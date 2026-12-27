@@ -83,6 +83,7 @@
     }
     .stylo-key.harp { background: linear-gradient(180deg, #b8ffd9 0%, #37c985 55%, #167a4e 100%); color: #052114; border-color: #0d4a30; }
     .stylo-key.lit { background: linear-gradient(180deg, #fff5c8, var(--amber)) !important; box-shadow: 0 0 18px var(--amber); }
+    .stylo-key.out-of-scale { opacity: 0.42; filter: saturate(0.3); }
     .stylo-sharp {
       position: absolute; top: 6px; width: 6.4%; height: 50%; z-index: 2;
       background: linear-gradient(180deg, #dfb14d 0%, #a87420 65%, #6f490d 100%);
@@ -90,6 +91,8 @@
       display: flex; align-items: flex-end; justify-content: center; padding-bottom: 3px;
       font-size: 0.52rem; font-weight: 800; color: #1a1002;
     }
+    .stylo-sharp.harp { background: linear-gradient(180deg, #74f2be 0%, #1ea16b 65%, #0c5738 100%); color: #031c11; }
+    .stylo-sharp.out-of-scale { opacity: 0.40; filter: saturate(0.28); }
     .stylo-sharp.lit { background: var(--orange); color: #fff; box-shadow: 0 0 14px var(--orange); }
 
     .tail-panel { display: flex; flex-direction: column; gap: 8px; }
@@ -140,7 +143,7 @@
       </div>
       <div class="main-grid">
         <div class="harmonic-deck">
-          <div class="split-lbl" style="color:#ffd48f"><span>▲ TOP HALF: CHORDS + ETCHED GOLD STYLOPHONE</span><span id="topModeTag">STYLO LEAD (SCALE-LOCK ON)</span></div>
+          <div class="split-lbl" style="color:#ffd48f"><span>▲ TOP HALF: CHORDS + ETCHED GOLD STYLOPHONE</span><span id="topModeTag">STYLO LEAD (CHROMATIC)</span></div>
           <div class="rail" id="topRail"></div>
           <div class="stylo-bezel"><div class="stylo-plate" id="styloPlate"><div class="stylo-nat-row" id="natRow"></div></div></div>
           <div class="rail" id="botRail"></div>
@@ -149,7 +152,7 @@
         <div class="tail-panel">
           <div class="oled-row">
             <div class="oled">
-              <div class="oled-top"><span class="bpm" id="oledBpm">[R] 115</span><span class="tag" id="oledMode">STYLO</span><span id="oledScore">0420</span></div>
+              <div class="oled-top"><span class="bpm" id="oledBpm">[R] 116</span><span class="tag" id="oledMode">STYLO</span><span id="oledScore">0420</span></div>
               <div class="oled-chord" id="oledChord">C</div>
               <div class="oled-sub"><span id="oledSub">GRV: OM-84</span><span id="oledPb">PB +0.0</span></div>
             </div>
@@ -160,7 +163,7 @@
             <button class="accent-btn orange" id="btnModeB">MODE_B: LIVE</button>
           </div>
           <div class="btn-row">
-            <button class="tool-btn" id="btnLock">SCALE-LOCK: ON</button>
+            <button class="tool-btn" id="btnLock">SCALE-LOCK: OFF</button>
             <button class="tool-btn" id="btnFlip">FLIP L ⇄ R</button>
           </div>
           <div class="btn-row">
@@ -173,8 +176,8 @@
     <div class="eq-base">
       <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
         <label style="font-size:0.72rem; font-weight:700;">Groove: <select id="grooveSel"></select></label>
-        <label style="font-size:0.72rem; font-weight:700;">Key: <select id="keySel"><option value="0">C</option><option value="2">D</option><option value="4">E</option><option value="5">F</option><option value="7">G</option><option value="9">A</option></select></label>
-        <label style="font-size:0.72rem; font-weight:700;">BPM: <input id="bpmIn" type="number" min="55" max="180" value="115" style="width:58px" /></label>
+        <label style="font-size:0.72rem; font-weight:700;">Key: <select id="keySel"><option value="0">C</option><option value="1">Db</option><option value="2">D</option><option value="3">Eb</option><option value="4">E</option><option value="5">F</option><option value="6">F#</option><option value="7">G</option><option value="8">Ab</option><option value="9">A</option><option value="10">Bb</option><option value="11">B</option></select></label>
+        <label style="font-size:0.72rem; font-weight:700;">BPM: <input id="bpmIn" type="number" min="55" max="180" value="116" style="width:58px" /></label>
         <label style="font-size:0.72rem; font-weight:700;">Voice: <select id="voiceSel"><option value="stylo">Stylophone Buzz</option><option value="harp">OM-84 Harp</option><option value="chip">8-Bit Pulse</option><option value="pad">Warm Pad</option></select></label>
       </div>
       <span style="font-size:0.7rem; font-weight:700; color:#555;">⚡ Drag Stylophone keys with mouse/touch!</span>
@@ -201,41 +204,100 @@
   </div>
 
   <script>
-    const TOP_KEYS = [
-      { lbl:"C", rom:"I★", root:0, q:"maj", g:true }, { lbl:"Dm", rom:"ii", root:2, q:"min", g:false },
-      { lbl:"Em", rom:"iii", root:4, q:"min", g:false }, { lbl:"F", rom:"IV★", root:5, q:"maj", g:true },
-      { lbl:"G", rom:"V★", root:7, q:"maj", g:true }, { lbl:"Am", rom:"vi★", root:9, q:"min", g:true },
-      { lbl:"B°", rom:"vii°", root:11, q:"dim", g:false }, { lbl:"Bb", rom:"bVII★", root:10, q:"maj", g:true }
+    const SHARP_NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
+    const FLAT_NAMES  = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"];
+    const FLAT_KEYS   = new Set([1, 3, 5, 6, 8, 10]);
+    const MAJOR_SCALE = [0, 2, 4, 5, 7, 9, 11];
+    const CHORD_DEFS = [
+      { rom:"I★",    root:0,  q:"maj", g:true  }, { rom:"ii",    root:2,  q:"min", g:false },
+      { rom:"iii",   root:4,  q:"min", g:false }, { rom:"IV★",   root:5,  q:"maj", g:true  },
+      { rom:"V★",    root:7,  q:"maj", g:true  }, { rom:"vi★",   root:9,  q:"min", g:true  },
+      { rom:"vii°",  root:11, q:"dim", g:false }, { rom:"bVII★", root:10, q:"maj", g:true  }
     ];
     const LIVE_BTNS = [
       { lbl:"PLAY", sub:"START" }, { lbl:"TAP", sub:"TEMPO" }, { lbl:"FILL", sub:"BAR-1" }, { lbl:"DROP", sub:"MUTE" },
       { lbl:"MEM", sub:"4-BAR" },  { lbl:"DRM", sub:"MUTE" },  { lbl:"BAS", sub:"MUTE" },  { lbl:"GRV+", sub:"NEXT" }
     ];
-    const NAT_LBL = ["C","D","E","F","G","A","B","C5","D5"];
-    const NAT_SEMI = [0,2,4,5,7,9,11,12,14];
-    const PENTA = [0,2,4,7,9,12,14,16,19];
+    // Real chromatic 15-key piano layout (C4..D5)
+    const NAT_LBL    = ["C4","D4","E4","F4","G4","A4","B4","C5","D5"];
+    const NAT_SEMI   = [0,2,4,5,7,9,11,12,14];
+    const SHARP_SEMI = [1,3,6,8,10,13];
     const SHARPS = [
-      { lbl:"C#", semi:1, left:"7.8%" }, { lbl:"D#", semi:3, left:"18.7%" },
-      { lbl:"F#", semi:6, left:"40.5%" }, { lbl:"G#", semi:8, left:"51.4%" },
-      { lbl:"A#", semi:10, left:"62.3%" }, { lbl:"C#5", semi:13, left:"84.1%" }
+      { lbl:"C#4", semi:1,  left:"7.8%"  }, { lbl:"D#4", semi:3,  left:"18.7%" },
+      { lbl:"F#4", semi:6,  left:"40.5%" }, { lbl:"G#4", semi:8,  left:"51.4%" },
+      { lbl:"A#4", semi:10, left:"62.3%" }, { lbl:"C#5", semi:13, left:"84.1%" }
     ];
     const GROOVES = [
-      { name:"OM-84 Rock", bpm:115, bd:"E0000000E0000080", sd:"0000D0000000D000", hh:"A6A6A6A6A6A6A6A6" },
-      { name:"Disco/Pop", bpm:122, bd:"F000F000F000F000", sd:"0000E0000000E000", hh:"6E6E6E6E6E6E6E6E" },
-      { name:"Trip-Hop", bpm:84, bd:"F000009000D00000", sd:"0000E0000000D008", hh:"9484948494849484" },
-      { name:"Lo-Fi Boom", bpm:88, bd:"F0000008A0000000", sd:"0000E0000000E004", hh:"8585858585858585" },
-      { name:"Chiptune", bpm:135, bd:"E000A000E000A080", sd:"0000E0000000E0A0", hh:"B6B6B6B6B6B6B6B6" },
-      { name:"Synthwave", bpm:110, bd:"F0000000F0000080", sd:"0000F0000000F000", hh:"A8A8A8A8A8A8A8A8" }
+      { name:"OM-84 Rock", bpm:116, bd:"F0000000F00000B0", sd:"0000D0000000D000", hh:"A6A6A6A6A6A6A6A6" },
+      { name:"Disco/Pop",  bpm:122, bd:"F000F000F000F000", sd:"0000E0000000E000", hh:"6E6E6E6E6E6E6E6E" },
+      { name:"Trip-Hop",   bpm:84,  bd:"F000009000D00000", sd:"0000E0000000D008", hh:"9484948494849484" },
+      { name:"Lo-Fi Boom", bpm:88,  bd:"F0000008A0000000", sd:"0000E0000000E004", hh:"8585858585858585" },
+      { name:"Chiptune",   bpm:135, bd:"E000A000E000A080", sd:"0000E0000000E0A0", hh:"B6B6B6B6B6B6B6B6" },
+      { name:"Synthwave",  bpm:110, bd:"F0000000F00000B0", sd:"0000F0000000F000", hh:"A8A8A8A8A8A8A8A8" }
     ];
 
-    let audioCtx = null, midiOut = null, selCol = 0, handRight = true, topMode = "STYLO", botMode = "LIVE", scaleLock = true;
+    // Non-clashing 8-step pocket drums (kick: 1, 3, 4&; snare: 2, 4)
+    const seqKick  = [1, 0, 0, 0, 1, 0, 0, 1];
+    const seqSnare = [0, 0, 1, 0, 0, 0, 1, 0];
+    const seqHat   = [1, 1, 1, 1, 1, 1, 1, 1];
+
+    const LOOKAHEAD_MS = 25;
+    const SCHEDULE_AHEAD_SEC = 0.10;
+
+    let audioCtx = null, midiOut = null, selCol = 0, handRight = true, topMode = "STYLO", botMode = "LIVE", scaleLock = false;
     let memRec = false, memPlay = false, memIdx = 0; const memSlots = [5,3,0,4];
-    const seqGrid = [[1,0,0,0,1,0,0,0],[0,0,1,0,0,0,1,0],[1,1,1,1,1,1,1,1]];
-    let beatTimer = null, step = 0, bar = 0, fillQ = false, dropOn = false, score = 420, dragging = false;
+    let beatTimer = null, nextStepTime = 0, step = 0, bar = 0, fillQ = false, dropOn = false, score = 420, dragging = false;
+    let visualTimers = [];
+    let lastNoteLbl = "C4";
     const flex = [0.1,0,0,0,0]; let whammy = 0;
     const activeOscs = [];
+
+    const getKeyRoot = () => Number(document.getElementById("keySel").value) || 0;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
-    const ensureAudio = () => { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); };
+    const midiName = (m, keyVal = getKeyRoot()) => {
+      const names = FLAT_KEYS.has(keyVal) ? FLAT_NAMES : SHARP_NAMES;
+      return names[((m % 12) + 12) % 12] + (Math.floor(m / 12) - 1);
+    };
+    const getChordLabel = (colIdx, keyVal = getKeyRoot()) => {
+      const c = CHORD_DEFS[colIdx];
+      const useFlat = FLAT_KEYS.has(keyVal) || colIdx === 7;
+      const names = useFlat ? FLAT_NAMES : SHARP_NAMES;
+      const suf = c.q === "min" ? "m" : (c.q === "dim" ? "°" : "");
+      return names[(keyVal + c.root) % 12] + suf;
+    };
+    const isInMajorScale = (semi, keyVal = getKeyRoot()) => MAJOR_SCALE.includes(((semi - keyVal) % 12 + 12) % 12);
+    const quantizeToMajorScale = (midi, keyVal = getKeyRoot()) => {
+      if (MAJOR_SCALE.includes(((midi - keyVal) % 12 + 12) % 12)) return midi;
+      for (const off of [-1, 1, -2, 2]) {
+        if (MAJOR_SCALE.includes(((midi + off - keyVal) % 12 + 12) % 12)) return midi + off;
+      }
+      return midi;
+    };
+    const getChordIntervals = (colIdx, add7th) => {
+      const c = CHORD_DEFS[colIdx];
+      const third = flex[3] > 0.55 ? 3 : (c.q === "maj" ? 4 : 3);
+      const fifth = c.q === "dim" ? 6 : 7;
+      const ivs = [0, third, fifth];
+      const seventh = (colIdx === 4 || colIdx === 7) ? 10 : (c.q === "maj" ? 11 : 10);
+      if (add7th || flex[1] > 0.5) ivs.push(seventh);
+      return ivs;
+    };
+    const getHarpMidiForSlot = (slot) => {
+      const k = getKeyRoot(), c = CHORD_DEFS[selCol], oct = flex[4] > 0.6 ? 12 : 0;
+      const ivs = getChordIntervals(selCol, false);
+      const base = 48 + k + c.root + oct; // Octave 3 ascending SonicStrings arpeggio
+      return base + ivs[slot % ivs.length] + Math.floor(slot / ivs.length) * 12;
+    };
+    const ensureAudio = () => {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
+      return audioCtx;
+    };
+    const clearVisualTimers = () => { visualTimers.forEach((id) => clearTimeout(id)); visualTimers = []; };
+    const scheduleVisual = (when, fn) => {
+      const delayMs = audioCtx ? Math.max(0, (when - audioCtx.currentTime) * 1000) : 0;
+      visualTimers.push(setTimeout(fn, delayMs));
+    };
 
     function pitchBendSemis() {
       const midBend = (topMode === "STYLO" && flex[2] > 0.1) ? ((flex[2] - 0.1) / 0.9) * 2.0 : 0.0;
@@ -249,67 +311,77 @@
       if (midiOut) { const v = Math.round(((st / 2.0) * 8191) + 8192); midiOut.send([0xE0, v & 0x7F, (v >> 7) & 0x7F]); }
     }
 
-    function playTone(note, vel=0.22, dur=0.45) {
-      ensureAudio(); const t = audioCtx.currentTime;
+    function playVoiceAt(note, vel=0.22, dur=0.45, when=null) {
+      const ctx = ensureAudio();
+      const t = when === null ? ctx.currentTime : Math.max(ctx.currentTime, when);
       const mode = document.getElementById("voiceSel").value;
-      const o = audioCtx.createOscillator(), f = audioCtx.createBiquadFilter(), g = audioCtx.createGain();
+      const o = ctx.createOscillator(), f = ctx.createBiquadFilter(), g = ctx.createGain();
       o.type = mode === "stylo" ? "sawtooth" : mode === "chip" ? "square" : mode === "pad" ? "sawtooth" : "triangle";
       o.frequency.value = hz(note);
-      o.detune.value = pitchBendSemis() * 100;
+      o.detune.setValueAtTime(pitchBendSemis() * 100, t);
       f.type = "lowpass"; f.frequency.value = mode === "stylo" ? 2100 + flex[1]*2200 : mode === "pad" ? 1300 : 4200;
       g.gain.setValueAtTime(0.001, t); g.gain.exponentialRampToValueAtTime(vel, t + 0.007); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
-      o.connect(f).connect(g).connect(audioCtx.destination); o.start(t); o.stop(t + dur + 0.02);
+      o.connect(f).connect(g).connect(ctx.destination); o.start(t); o.stop(t + dur + 0.02);
       activeOscs.push(o); o.onended = () => { const idx = activeOscs.indexOf(o); if (idx >= 0) activeOscs.splice(idx, 1); };
     }
-    function playDrum(k, a) {
-      ensureAudio(); const t = audioCtx.currentTime;
+    function playDrumAt(k, a, when=null) {
+      const ctx = ensureAudio();
+      const t = when === null ? ctx.currentTime : Math.max(ctx.currentTime, when);
       if (k === "bd") {
-        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        const o = ctx.createOscillator(), g = ctx.createGain();
         o.frequency.setValueAtTime(145, t); o.frequency.exponentialRampToValueAtTime(44, t + 0.11);
         g.gain.setValueAtTime(0.32*a, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.14);
-        o.connect(g).connect(audioCtx.destination); o.start(t); o.stop(t + 0.16);
+        o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.16);
       } else {
-        const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * (k==="sd"?0.1:0.03), audioCtx.sampleRate);
+        const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * (k==="sd"?0.1:0.03)), ctx.sampleRate);
         const d = buf.getChannelData(0); for (let i=0;i<d.length;i++) d[i]=Math.random()*2-1;
-        const s = audioCtx.createBufferSource(); s.buffer = buf;
-        const f = audioCtx.createBiquadFilter(); f.type = k==="sd"?"bandpass":"highpass"; f.frequency.value = k==="sd"?1800:6500;
-        const g = audioCtx.createGain(); g.gain.setValueAtTime((k==="sd"?0.17:0.08)*a, t); g.gain.exponentialRampToValueAtTime(0.001, t + (k==="sd"?0.1:0.03));
-        s.connect(f).connect(g).connect(audioCtx.destination); s.start(t);
+        const s = ctx.createBufferSource(); s.buffer = buf;
+        const f = ctx.createBiquadFilter(); f.type = k==="sd"?"bandpass":"highpass"; f.frequency.value = k==="sd"?1800:6500;
+        const g = ctx.createGain(); g.gain.setValueAtTime((k==="sd"?0.17:0.08)*a, t); g.gain.exponentialRampToValueAtTime(0.001, t + (k==="sd"?0.1:0.03));
+        s.connect(f).connect(g).connect(ctx.destination); s.start(t);
       }
     }
 
     function triggerStylo(isSharp, idx, el) {
-      const k = Number(document.getElementById("keySel").value), oct = flex[4] > 0.6 ? 12 : 0;
-      let note = 60 + k + oct;
+      const k = getKeyRoot(), oct = flex[4] > 0.6 ? 12 : 0;
+      const semi = isSharp ? SHARP_SEMI[idx] : NAT_SEMI[idx];
+      let note;
       if (topMode === "STYLO") {
-        note += isSharp ? SHARPS[idx].semi : (scaleLock ? PENTA[idx] : NAT_SEMI[idx]);
+        note = 60 + oct + semi;
+        if (scaleLock) note = quantizeToMajorScale(note, k);
       } else {
-        const c = TOP_KEYS[selCol], zone = isSharp ? idx + 9 : idx;
-        const iv = c.q === "maj" ? [0,4,7] : c.q === "dim" ? [0,3,6] : [0,3,7];
-        note = 48 + k + c.root + oct + iv[zone % 3] + Math.floor(zone / 3) * 12;
+        note = getHarpMidiForSlot(semi);
       }
       const dur = flex[0] > 0.8 ? 1.15 : 0.42;
-      playTone(note, 0.2, dur);
+      playVoiceAt(note, 0.2, dur, null);
+      lastNoteLbl = midiName(note, k);
       if (midiOut) { midiOut.send([0x90, note, 102]); setTimeout(() => midiOut.send([0x80, note, 0]), dur*1000); }
-      el.classList.add("lit"); setTimeout(() => el.classList.remove("lit"), 150);
+      if (el) { el.classList.add("lit"); setTimeout(() => el.classList.remove("lit"), 150); }
       score++; updateOled();
     }
 
     function buildStyloPlate() {
       const natRow = document.getElementById("natRow"), plate = document.getElementById("styloPlate");
+      const k = getKeyRoot();
       natRow.innerHTML = "";
       plate.querySelectorAll(".stylo-sharp").forEach((n) => n.remove());
       NAT_LBL.forEach((lbl, i) => {
+        const semi = NAT_SEMI[i];
+        const inScale = !scaleLock || isInMajorScale(semi, k);
         const d = document.createElement("div");
-        d.className = "stylo-key" + (topMode === "HARP" ? " harp" : "");
-        d.textContent = topMode === "STYLO" ? (scaleLock ? ["C","D","E","G","A","C5","D5","E5","G5"][i] : lbl) : `H${i+1}`;
+        d.className = "stylo-key" + (topMode === "HARP" ? " harp" : "") + ((topMode === "STYLO" && scaleLock && !inScale) ? " out-of-scale" : "");
+        d.textContent = topMode === "STYLO" ? lbl : midiName(getHarpMidiForSlot(semi), k);
         d.onpointerdown = () => { dragging = true; triggerStylo(false, i, d); };
         d.onpointerenter = () => { if (dragging) triggerStylo(false, i, d); };
         natRow.appendChild(d);
       });
       SHARPS.forEach((sh, i) => {
+        const semi = sh.semi;
+        const inScale = !scaleLock || isInMajorScale(semi, k);
         const d = document.createElement("div");
-        d.className = "stylo-sharp"; d.style.left = sh.left; d.textContent = sh.lbl;
+        d.className = "stylo-sharp" + (topMode === "HARP" ? " harp" : "") + ((topMode === "STYLO" && scaleLock && !inScale) ? " out-of-scale" : "");
+        d.style.left = sh.left;
+        d.textContent = topMode === "STYLO" ? sh.lbl : midiName(getHarpMidiForSlot(semi), k);
         d.onpointerdown = (e) => { e.stopPropagation(); dragging = true; triggerStylo(true, i, d); };
         d.onpointerenter = () => { if (dragging) triggerStylo(true, i, d); };
         plate.appendChild(d);
@@ -318,17 +390,21 @@
 
     function renderRails() {
       const topEl = document.getElementById("topRail"), botEl = document.getElementById("botRail");
+      const k = getKeyRoot();
       topEl.innerHTML = ""; botEl.innerHTML = "";
       const order = handRight ? [0,1,2,3,4,5,6,7] : [7,6,5,4,3,2,1,0];
       order.forEach((i) => {
-        const c = TOP_KEYS[i], b = document.createElement("button");
+        const c = CHORD_DEFS[i], b = document.createElement("button");
+        const cLbl = getChordLabel(i, k);
         b.className = "key melody" + (c.g?" golden":"") + (i===selCol?" active":"");
-        b.innerHTML = `<span>${c.lbl}</span><small>${c.rom}</small>`;
+        b.innerHTML = `<span>${cLbl}</span><small>${c.rom}</small>`;
         b.onclick = () => {
           selCol = i;
           if (memRec) { memSlots[memIdx++] = i; if (memIdx >= 4) { memIdx = 0; memRec = false; memPlay = true; } }
-          const k = Number(document.getElementById("keySel").value);
-          [0, c.q==="maj"?4:3, c.q==="dim"?6:7].forEach((st) => playTone(60 + k + c.root + st, 0.08, 0.5));
+          const ctx = ensureAudio();
+          const t0 = ctx.currentTime;
+          getChordIntervals(i, false).forEach((st, idx) => playVoiceAt(48 + k + c.root + st, 0.085, 0.55, t0 + idx * 0.015));
+          if (topMode === "HARP") buildStyloPlate();
           renderRails(); updateOled();
         };
         topEl.appendChild(b);
@@ -344,18 +420,18 @@
           if (i===5 || i===6) cls += " cyan-on";
           b.innerHTML = `<span>${LIVE_BTNS[i].lbl}</span><small>${LIVE_BTNS[i].sub}</small>`;
         } else {
-          if (seqGrid[0][i]) cls += " org-on";
+          if (seqKick[i]) cls += " org-on";
           if (beatTimer && (step % 8) === i) cls += " playhead";
           b.innerHTML = `<span>${i+1}</span><small>KCK</small>`;
         }
         b.className = cls;
         b.onclick = () => {
-          if (botMode === "SEQ") seqGrid[0][i] = seqGrid[0][i] ? 0 : 1;
+          if (botMode === "SEQ") seqKick[i] = seqKick[i] ? 0 : 1;
           else if (i===0) beatTimer ? stopBeat() : startBeat();
           else if (i===2) { fillQ = true; if (!beatTimer) startBeat(); }
           else if (i===3) dropOn = !dropOn;
           else if (i===4) { if (!memRec && !memPlay) { memRec = true; memIdx = 0; } else if (memRec) { memRec = false; memPlay = true; } else memPlay = false; }
-          else if (i===7) { const gs = document.getElementById("grooveSel"); gs.value = (Number(gs.value)+1)%GROOVES.length; document.getElementById("bpmIn").value = GROOVES[Number(gs.value)].bpm; if (beatTimer) { stopBeat(); startBeat(); } }
+          else if (i===7) { const gs = document.getElementById("grooveSel"); gs.value = (Number(gs.value)+1)%GROOVES.length; document.getElementById("bpmIn").value = GROOVES[Number(gs.value)].bpm; }
           renderRails(); updateOled();
         };
         botEl.appendChild(b);
@@ -366,9 +442,9 @@
       document.getElementById("oledBpm").textContent = `${handRight?"[R]":"[L]"} ${document.getElementById("bpmIn").value}`;
       document.getElementById("oledMode").textContent = topMode;
       document.getElementById("oledScore").textContent = String(score).padStart(4, "0");
-      document.getElementById("oledChord").textContent = TOP_KEYS[selCol].lbl;
-      document.getElementById("oledSub").textContent = GROOVES[Number(document.getElementById("grooveSel").value)].name;
-      document.getElementById("topModeTag").textContent = topMode==="STYLO" ? `STYLO LEAD (LOCK ${scaleLock?"ON":"OFF"})` : "OMNI HARP STRUM";
+      document.getElementById("oledChord").textContent = getChordLabel(selCol);
+      document.getElementById("oledSub").textContent = `${lastNoteLbl} · ${GROOVES[Number(document.getElementById("grooveSel").value)].name}`;
+      document.getElementById("topModeTag").textContent = topMode==="STYLO" ? `STYLO LEAD (${scaleLock?"SCALE-LOCK":"CHROMATIC"})` : "OMNI HARP STRUM";
       document.getElementById("botModeTag").textContent = botMode==="LIVE" ? "▼ BOTTOM: LIVE BEAT DECK" : "▼ BOTTOM: 8-STEP SEQ";
       document.getElementById("btnModeT").textContent = `MODE_T: ${topMode}`;
       document.getElementById("btnModeB").textContent = `MODE_B: ${botMode}`;
@@ -376,27 +452,77 @@
       applyLiveBend();
     }
 
-    function stepTick() {
-      const g = GROOVES[Number(document.getElementById("grooveSel").value)], s = step % 16;
-      if (s === 0 && memPlay) { selCol = memSlots[bar % 4]; bar = (bar + 1) % 4; }
-      let bd = botMode==="SEQ" ? (seqGrid[0][s%8]?14:0) : parseInt(g.bd[s], 16);
-      let sd = parseInt(g.sd[s], 16), hh = parseInt(g.hh[s], 16);
-      if (fillQ && s >= 12) { sd = 14; hh = 0; }
-      if (!dropOn) { if (bd) playDrum("bd", bd/15); if (sd) playDrum("sd", sd/15); }
-      if (hh) playDrum("hh", hh/15);
-      step = (step + 1) % 16; if (step === 0) fillQ = false;
-      if (botMode === "SEQ" || s === 0) { renderRails(); updateOled(); }
+    function scheduleStep(when, s) {
+      const g = GROOVES[Number(document.getElementById("grooveSel").value)];
+      const curBar = bar;
+      if (s === 0 && memPlay) {
+        const nextChord = memSlots[curBar % 4];
+        const k = getKeyRoot();
+        const c = CHORD_DEFS[nextChord];
+        getChordIntervals(nextChord, false).forEach((st, idx) => playVoiceAt(48 + k + c.root + st, 0.065, 0.65, when + idx * 0.015));
+        bar = (bar + 1) % 4;
+        scheduleVisual(when, () => { selCol = nextChord; if (topMode === "HARP") buildStyloPlate(); renderRails(); updateOled(); });
+      }
+      if (botMode === "SEQ") {
+        const s8 = s % 8;
+        if (!dropOn) {
+          if (seqKick[s8]) playDrumAt("bd", s8 === 0 || s8 === 4 ? 1.0 : 0.78, when);
+          if (seqSnare[s8] || (fillQ && s8 >= 6)) playDrumAt("sd", 0.85, when);
+        }
+        if (seqHat[s8]) playDrumAt("hh", s8 % 2 === 0 ? 0.6 : 0.34, when);
+      } else {
+        let bd = parseInt(g.bd[s], 16), sd = parseInt(g.sd[s], 16), hh = parseInt(g.hh[s], 16);
+        if (fillQ && s >= 12) { sd = 14; hh = 0; }
+        if (!dropOn) { if (bd) playDrumAt("bd", bd/15, when); if (sd) playDrumAt("sd", sd/15, when); }
+        if (hh) playDrumAt("hh", hh/15, when);
+      }
+      scheduleVisual(when, () => {
+        step = s;
+        if (botMode === "SEQ" || s === 0) { renderRails(); updateOled(); }
+      });
     }
-    function startBeat() { const ms = 60000 / (Number(document.getElementById("bpmIn").value) * 4); stepTick(); beatTimer = setInterval(stepTick, ms); }
-    function stopBeat() { clearInterval(beatTimer); beatTimer = null; step = 0; }
+
+    function schedulerTick() {
+      const ctx = ensureAudio();
+      if (!beatTimer) return;
+      const stepSec = 60 / (Number(document.getElementById("bpmIn").value) * (botMode === "SEQ" ? 2 : 4));
+      while (nextStepTime < ctx.currentTime + SCHEDULE_AHEAD_SEC) {
+        const s = step % (botMode === "SEQ" ? 8 : 16);
+        scheduleStep(nextStepTime, s);
+        nextStepTime += stepSec;
+        step = (s + 1) % (botMode === "SEQ" ? 8 : 16);
+        if (step === 0) fillQ = false;
+      }
+    }
+    function startBeat() {
+      stopBeat();
+      const ctx = ensureAudio();
+      step = 0;
+      nextStepTime = ctx.currentTime + 0.03;
+      beatTimer = setInterval(schedulerTick, LOOKAHEAD_MS);
+      schedulerTick();
+    }
+    function stopBeat() { clearInterval(beatTimer); beatTimer = null; clearVisualTimers(); step = 0; }
 
     window.addEventListener("pointerup", () => dragging = false);
+    const KEY_NAT_MAP = { a:0, s:1, d:2, f:3, g:4, h:5, j:6, k:7, l:8 };
+    const KEY_SHARP_MAP = { w:0, e:1, t:2, y:3, u:4, o:5 };
+    document.addEventListener("keydown", (e) => {
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+      if (tag === "input" || tag === "select" || tag === "textarea") return;
+      const k = e.key.toLowerCase();
+      if (k in KEY_NAT_MAP) triggerStylo(false, KEY_NAT_MAP[k], document.querySelectorAll(".stylo-key")[KEY_NAT_MAP[k]]);
+      else if (k in KEY_SHARP_MAP) triggerStylo(true, KEY_SHARP_MAP[k], document.querySelectorAll(".stylo-sharp")[KEY_SHARP_MAP[k]]);
+      else if (/^[1-8]$/.test(k)) { const b = document.querySelectorAll("#topRail .key")[Number(k)-1]; if (b) b.click(); }
+    });
     const spk = document.getElementById("teSpk");
     for (let i = 0; i < 25; i++) spk.appendChild(document.createElement("i"));
     const gs = document.getElementById("grooveSel");
     GROOVES.forEach((g,i) => { const o = document.createElement("option"); o.value=i; o.textContent=`${i+1}. ${g.name}`; gs.appendChild(o); });
-    gs.onchange = () => { document.getElementById("bpmIn").value = GROOVES[Number(gs.value)].bpm; if (beatTimer) { stopBeat(); startBeat(); } updateOled(); };
-    document.getElementById("bpmIn").onchange = () => { if (beatTimer) { stopBeat(); startBeat(); } updateOled(); };
+    gs.onchange = () => { document.getElementById("bpmIn").value = GROOVES[Number(gs.value)].bpm; updateOled(); };
+    document.getElementById("keySel").onchange = () => { buildStyloPlate(); renderRails(); updateOled(); };
+    document.getElementById("bpmIn").onchange = () => { updateOled(); };
     document.getElementById("btnModeT").onclick = () => { topMode = topMode==="STYLO"?"HARP":"STYLO"; buildStyloPlate(); updateOled(); };
     document.getElementById("btnModeB").onclick = () => { botMode = botMode==="LIVE"?"SEQ":"LIVE"; renderRails(); updateOled(); };
     document.getElementById("btnLock").onclick = () => { scaleLock = !scaleLock; buildStyloPlate(); updateOled(); };
@@ -407,10 +533,10 @@
       alert(midiOut ? `Connected -> ${midiOut.name}` : "No external MIDI found — using Web Audio preview!");
     };
     document.getElementById("btnExport").onclick = () => {
-      const p = { schema:"omniglove.preset.v1", rev:"S.1", mode:topMode, scaleLock, bpm:Number(document.getElementById("bpmIn").value), chordMem:memSlots.map(i=>TOP_KEYS[i].lbl) };
+      const p = { schema:"omniglove.preset.v1", rev:"S.1", mode:topMode, scaleLock, bpm:Number(document.getElementById("bpmIn").value), chordMem:memSlots.map(i=>getChordLabel(i)) };
       const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(p,null,2)],{type:"application/json"})); a.download="omni-glove-rev-s1.json"; a.click();
     };
-    for (let i=0;i<5;i++) { const inp = document.getElementById("f"+i); inp.oninput = () => { flex[i]=Number(inp.value)/100; document.getElementById("v"+i).textContent=inp.value+"%"; applyLiveBend(); }; }
+    for (let i=0;i<5;i++) { const inp = document.getElementById("f"+i); inp.oninput = () => { flex[i]=Number(inp.value)/100; document.getElementById("v"+i).textContent=inp.value+"%"; if (topMode==="HARP" && (i===1||i===3||i===4)) buildStyloPlate(); applyLiveBend(); }; }
     document.getElementById("whammy").oninput = (e) => { whammy = Number(e.target.value)/100; document.getElementById("vWham").textContent = (whammy*2).toFixed(1)+"st"; applyLiveBend(); };
 
     buildStyloPlate(); renderRails(); updateOled();

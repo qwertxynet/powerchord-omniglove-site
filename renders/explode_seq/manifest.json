@@ -1,0 +1,71 @@
+{
+  "width": 1400,
+  "height": 840,
+  "count": 13,
+  "bgHex": "#0e131b",
+  "frames": [
+    "renders/explode_seq/frame_00.webp",
+    "renders/explode_seq/frame_01.webp",
+    "renders/explode_seq/frame_02.webp",
+    "renders/explode_seq/frame_03.webp",
+    "renders/explode_seq/frame_04.webp",
+    "renders/explode_seq/frame_05.webp",
+    "renders/explode_seq/frame_06.webp",
+    "renders/explode_seq/frame_07.webp",
+    "renders/explode_seq/frame_08.webp",
+    "renders/explode_seq/frame_09.webp",
+    "renders/explode_seq/frame_10.webp",
+    "renders/explode_seq/frame_11.webp",
+    "renders/explode_seq/frame_12.webp"
+  ],
+  "hotspots": [
+    {
+      "id": "canopy",
+      "obj": "Upper_Canopy",
+      "title": "Translucent SLA Canopy",
+      "desc": "Dyed SLA 8001 Translucent Canopy (164\u00d774\u00d77.2 mm)",
+      "x": 0.5399,
+      "y": 0.3449
+    },
+    {
+      "id": "pcb",
+      "obj": "PCB_Spine_4L",
+      "title": "3-Panel ENIG PCB",
+      "desc": "3-Panel ENIG Spine & Dual 15\u00b0 Canted Wings (~$24)",
+      "x": 0.6761,
+      "y": 0.4504
+    },
+    {
+      "id": "ffc",
+      "obj": "FFC_Jumper_1",
+      "title": "10-Pin FFC Jumpers",
+      "desc": "Wurth 10-Pin 0.5 mm Type-A FFC Jumpers",
+      "x": 0.6379,
+      "y": 0.4022
+    },
+    {
+      "id": "speaker",
+      "obj": "BoxSpk_20x30x6",
+      "title": "Sealed Box Speaker",
+      "desc": "20\u00d730\u00d76 mm Sealed Box Speaker + Poron Gasket",
+      "x": 0.7648,
+      "y": 0.5412
+    },
+    {
+      "id": "battery",
+      "obj": "LiPo_G10_Armor",
+      "title": "G10 Armor & LiPo Vault",
+      "desc": "0.4 mm G10 Anti-Puncture Armor + 503562 LiPo Vault",
+      "x": 0.6611,
+      "y": 0.5479
+    },
+    {
+      "id": "dock",
+      "obj": "Dock_Housing",
+      "title": "N52 Breakaway Dock",
+      "desc": "Anti-Parallel N52 Magnetic Breakaway Wrist Dock",
+      "x": 0.5088,
+      "y": 0.4882
+    }
+  ]
+}
