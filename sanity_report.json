@@ -1,0 +1,182 @@
+{
+  "model": "PowerChord OMNI-GLOVE REV S.1 PRO",
+  "blend_file": "/home/mojo/.gemini/antigravity/scratch/omnichord-powerglove/hardware/cad/omni_glove_rev_s1_pro.blend",
+  "overall_status": "PASS",
+  "checks": {
+    "check_1_mesh_integrity": {
+      "status": "PASS",
+      "hardware_mesh_objects": 226,
+      "total_evaluated_vertices": 109292,
+      "empty_meshes": [],
+      "non_finite_vertex_objects": []
+    },
+    "check_2_gauntlet_dimensions": {
+      "status": "PASS",
+      "nominal_length_mm": 164.0,
+      "measured_length_mm": 164.0,
+      "length_delta_mm": 0.0,
+      "nominal_elbow_width_mm": 74.0,
+      "lower_cradle_elbow_chord_width_mm": 77.42,
+      "lower_cradle_width_within_5mm": true,
+      "upper_canopy_chord_bbox_width_mm": 85.23,
+      "upper_canopy_chord_within_5mm": false,
+      "upper_canopy_developed_arc_width_mm": 74.0,
+      "upper_canopy_arc_within_5mm": true,
+      "combined_bbox_width_mm": 85.23,
+      "note": "Length matches 164.00 mm exactly. Lower_Cradle chord width (77.42 mm) is within +/-5 mm. Upper_Canopy projects radially outward onto r = R_DECK_TOP(76) + z(16.2) = 92.2 mm, so its chord bbox flares to 85.23 mm even though its developed arc width matches ~74 mm."
+    },
+    "check_3_wrist_clearance": {
+      "status": "PASS",
+      "lower_cradle_min_x_mm": -82.0,
+      "compglove_wristcuff_max_x_mm": -97.51,
+      "clearance_mm": 15.51
+    },
+    "check_4_stylophone_pad_height": {
+      "status": "PASS",
+      "stylo_base_top_z_mm": 15.6,
+      "stylo_copper_bezel_floor_z_mm": 14.81,
+      "stylo_copper_bezel_lip_top_z_mm": 16.5,
+      "buried_pads": [],
+      "min_clearance_above_base_mm": 0.65,
+      "min_clearance_above_bezel_floor_mm": 1.44,
+      "pads": {
+        "StyloNat_0": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_1": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_2": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_3": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_4": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_5": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_6": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_7": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloNat_8": {
+          "top_z_mm": 16.25,
+          "above_stylo_base_mm": 0.65,
+          "above_bezel_floor_mm": 1.44,
+          "relative_to_bezel_lip_mm": -0.25
+        },
+        "StyloSharp_0": {
+          "top_z_mm": 16.56,
+          "above_stylo_base_mm": 0.96,
+          "above_bezel_floor_mm": 1.75,
+          "relative_to_bezel_lip_mm": 0.06
+        },
+        "StyloSharp_1": {
+          "top_z_mm": 16.56,
+          "above_stylo_base_mm": 0.96,
+          "above_bezel_floor_mm": 1.74,
+          "relative_to_bezel_lip_mm": 0.06
+        },
+        "StyloSharp_3": {
+          "top_z_mm": 16.56,
+          "above_stylo_base_mm": 0.96,
+          "above_bezel_floor_mm": 1.74,
+          "relative_to_bezel_lip_mm": 0.06
+        },
+        "StyloSharp_4": {
+          "top_z_mm": 16.55,
+          "above_stylo_base_mm": 0.95,
+          "above_bezel_floor_mm": 1.74,
+          "relative_to_bezel_lip_mm": 0.05
+        },
+        "StyloSharp_5": {
+          "top_z_mm": 16.55,
+          "above_stylo_base_mm": 0.95,
+          "above_bezel_floor_mm": 1.74,
+          "relative_to_bezel_lip_mm": 0.05
+        },
+        "StyloSharp_7": {
+          "top_z_mm": 16.55,
+          "above_stylo_base_mm": 0.95,
+          "above_bezel_floor_mm": 1.74,
+          "relative_to_bezel_lip_mm": 0.05
+        }
+      },
+      "note": "All 15 gold pads sit +0.65 mm or more above Stylo_Base top and +1.44 mm above bezel floor. Natural pads sit 0.25 mm recessed inside the protective 0.85 mm copper lip rim; sharp pads stand +0.05 mm proud."
+    },
+    "check_5_stylus_clip_docking": {
+      "status": "PASS",
+      "stylus_shaft_center_y_mm": 38.46,
+      "stylus_shaft_center_z_mm": 9.33,
+      "union_y_range_mm": [
+        30.99,
+        43.34
+      ],
+      "union_z_range_mm": [
+        3.54,
+        12.39
+      ],
+      "in_union_envelope": true,
+      "clips": {
+        "StylusClip_-44.0": {
+          "y_range_mm": [
+            30.99,
+            38.47
+          ],
+          "z_range_mm": [
+            5.78,
+            12.39
+          ],
+          "shaft_center_in_y": true,
+          "shaft_center_in_z": true,
+          "y_edge_margin_mm": 0.006,
+          "z_edge_margin_mm": 3.054
+        },
+        "StylusClip_2.0": {
+          "y_range_mm": [
+            35.77,
+            43.34
+          ],
+          "z_range_mm": [
+            3.54,
+            10.36
+          ],
+          "shaft_center_in_y": true,
+          "shaft_center_in_z": true,
+          "y_edge_margin_mm": 2.697,
+          "z_edge_margin_mm": 1.03
+        }
+      },
+      "note": "Horizontal Stylus_Shaft center lies inside both individual clip envelopes and their union. Engineering flag for REV S.2: Y edge margin at StylusClip_-44.0 is only +0.01 mm because the forearm tapers between X=-44 and X=+2 while the stylus stays un-yawed."
+    }
+  }
+}

@@ -1,0 +1,568 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1140" width="1800" height="1140">
+<rect x="0" y="0" width="1800" height="1140" fill="#f8fafc"/>
+<rect x="28" y="28" width="1744" height="1084" fill="#f8fafc"/>
+<line x1="52" y1="76" x2="52" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="88" y1="76" x2="88" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="124" y1="76" x2="124" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="160" y1="76" x2="160" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="196" y1="76" x2="196" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="232" y1="76" x2="232" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="268" y1="76" x2="268" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="304" y1="76" x2="304" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="340" y1="76" x2="340" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="376" y1="76" x2="376" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="412" y1="76" x2="412" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="448" y1="76" x2="448" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="484" y1="76" x2="484" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="520" y1="76" x2="520" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="556" y1="76" x2="556" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="592" y1="76" x2="592" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="628" y1="76" x2="628" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="664" y1="76" x2="664" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="700" y1="76" x2="700" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="736" y1="76" x2="736" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="772" y1="76" x2="772" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="808" y1="76" x2="808" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="844" y1="76" x2="844" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="880" y1="76" x2="880" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="916" y1="76" x2="916" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="952" y1="76" x2="952" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="988" y1="76" x2="988" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1024" y1="76" x2="1024" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1060" y1="76" x2="1060" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1096" y1="76" x2="1096" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1132" y1="76" x2="1132" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1168" y1="76" x2="1168" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1204" y1="76" x2="1204" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1240" y1="76" x2="1240" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1276" y1="76" x2="1276" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1312" y1="76" x2="1312" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1348" y1="76" x2="1348" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1384" y1="76" x2="1384" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1420" y1="76" x2="1420" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1456" y1="76" x2="1456" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1492" y1="76" x2="1492" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1528" y1="76" x2="1528" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1564" y1="76" x2="1564" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1600" y1="76" x2="1600" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1636" y1="76" x2="1636" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1672" y1="76" x2="1672" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1708" y1="76" x2="1708" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="1744" y1="76" x2="1744" y2="1112" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="100" x2="1772" y2="100" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="136" x2="1772" y2="136" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="172" x2="1772" y2="172" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="208" x2="1772" y2="208" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="244" x2="1772" y2="244" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="280" x2="1772" y2="280" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="316" x2="1772" y2="316" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="352" x2="1772" y2="352" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="388" x2="1772" y2="388" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="424" x2="1772" y2="424" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="460" x2="1772" y2="460" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="496" x2="1772" y2="496" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="532" x2="1772" y2="532" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="568" x2="1772" y2="568" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="604" x2="1772" y2="604" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="640" x2="1772" y2="640" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="676" x2="1772" y2="676" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="712" x2="1772" y2="712" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="748" x2="1772" y2="748" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="784" x2="1772" y2="784" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="820" x2="1772" y2="820" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="856" x2="1772" y2="856" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="892" x2="1772" y2="892" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="928" x2="1772" y2="928" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="964" x2="1772" y2="964" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="1000" x2="1772" y2="1000" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="1036" x2="1772" y2="1036" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="1072" x2="1772" y2="1072" stroke="#e2e8f0" stroke-width="0.6"/>
+<line x1="28" y1="1108" x2="1772" y2="1108" stroke="#e2e8f0" stroke-width="0.6"/>
+<rect x="20" y="20" width="1760" height="1100" fill="none" stroke="#0f172a" stroke-width="2.4"/>
+<rect x="28" y="28" width="1744" height="1084" fill="none" stroke="#475569" stroke-width="1.2"/>
+<rect x="28" y="28" width="1744" height="48" fill="#0f172a"/>
+<text x="46" y="51" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">SHEET 3 — CANTED WINGS: TCA8418 KEY MATRIX, 18× SK6812 RGB, ENCODERS &amp; FFC ZIF</text>
+<text x="46" y="68" font-family="monospace" font-size="10.2" fill="#93c5fd">sheet3_canted_wings_io.kicad_sch | U8 TCA8418 (0x34) | SW1..18 Kailh Choc | D1..18 SK6812-MINI-E | ENC1/2 EC11J | J5A/B &amp; J6A/B FFC</text>
+<rect x="1360" y="42" width="12" height="12" fill="#b91c1c" rx="2"/>
+<text x="1377" y="52" font-family="sans-serif" font-size="10" fill="#f8fafc">Power</text>
+<rect x="1430" y="42" width="12" height="12" fill="#1d4ed8" rx="2"/>
+<text x="1447" y="52" font-family="sans-serif" font-size="10" fill="#f8fafc">Buses</text>
+<rect x="1500" y="42" width="12" height="12" fill="#047857" rx="2"/>
+<text x="1517" y="52" font-family="sans-serif" font-size="10" fill="#f8fafc">Signals</text>
+<rect x="1580" y="42" width="12" height="12" fill="#6d28d9" rx="2"/>
+<text x="1597" y="52" font-family="sans-serif" font-size="10" fill="#f8fafc">ESD / Touch</text>
+<rect x="1682" y="42" width="12" height="12" fill="#dc2626" rx="2"/>
+<text x="1699" y="52" font-family="sans-serif" font-size="10" fill="#fca5a5">NC / Guard</text>
+<rect x="158.0" y="128.0" width="225.0" height="275.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="155.0" y="125.0" width="225.0" height="275.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="155.0" y="125.0" width="225.0" height="30.0" rx="4" ry="4" fill="#0f766e" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="155.0" y="143.0" width="225.0" height="12.0" fill="#0f766e" stroke="none" stroke-width="1.4"/>
+<text x="163.0" y="139.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">U8</text>
+<text x="372.0" y="139.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">TCA8418RTWR</text>
+<text x="163.0" y="150.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">I2C0: 0x34 | 18-Key Scanner</text>
+<line x1="139.0" y1="165.0" x2="155.0" y2="165.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round"/>
+<text x="151.0" y="161.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">1</text>
+<text x="161.0" y="168.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">SDA</text>
+<text x="135.0" y="168.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#1d4ed8" text-anchor="end">I2C0_SDA</text>
+<line x1="139.0" y1="209.6" x2="155.0" y2="209.6" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round"/>
+<text x="151.0" y="206.1" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">2</text>
+<text x="161.0" y="212.6" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">SCL</text>
+<text x="135.0" y="212.6" font-family="monospace" font-size="8.6" font-weight="bold" fill="#1d4ed8" text-anchor="end">I2C0_SCL</text>
+<line x1="139.0" y1="254.2" x2="155.0" y2="254.2" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="151.0" y="250.7" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">3</text>
+<text x="161.0" y="257.2" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">INT#</text>
+<text x="135.0" y="257.2" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">TCA_IRQ (IO7)</text>
+<line x1="139.0" y1="298.8" x2="155.0" y2="298.8" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="151.0" y="295.3" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">4</text>
+<text x="161.0" y="301.8" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">RST#</text>
+<text x="135.0" y="301.8" font-family="monospace" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="end">+3V3</text>
+<line x1="139.0" y1="343.4" x2="155.0" y2="343.4" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="151.0" y="339.9" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">5</text>
+<text x="161.0" y="346.4" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">VCC</text>
+<text x="135.0" y="346.4" font-family="monospace" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="end">+3V3</text>
+<line x1="139.0" y1="388.0" x2="155.0" y2="388.0" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="151.0" y="384.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">6</text>
+<text x="161.0" y="391.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">GND</text>
+<text x="135.0" y="391.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="end">GND</text>
+<line x1="380.0" y1="165.0" x2="396.0" y2="165.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="161.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">7</text>
+<text x="374.0" y="168.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ROW0</text>
+<text x="400.0" y="168.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_ROW0</text>
+<line x1="380.0" y1="192.9" x2="396.0" y2="192.9" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="189.4" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">8</text>
+<text x="374.0" y="195.9" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ROW1</text>
+<text x="400.0" y="195.9" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_ROW1</text>
+<line x1="380.0" y1="220.8" x2="396.0" y2="220.8" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="217.2" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">9</text>
+<text x="374.0" y="223.8" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ROW2</text>
+<text x="400.0" y="223.8" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_ROW2</text>
+<line x1="380.0" y1="248.6" x2="396.0" y2="248.6" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="245.1" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">10</text>
+<text x="374.0" y="251.6" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ROW3</text>
+<text x="400.0" y="251.6" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_ROW3</text>
+<line x1="380.0" y1="276.5" x2="396.0" y2="276.5" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="273.0" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">11</text>
+<text x="374.0" y="279.5" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COL0</text>
+<text x="400.0" y="279.5" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_COL0</text>
+<line x1="380.0" y1="304.4" x2="396.0" y2="304.4" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="300.9" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">12</text>
+<text x="374.0" y="307.4" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COL1</text>
+<text x="400.0" y="307.4" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_COL1</text>
+<line x1="380.0" y1="332.2" x2="396.0" y2="332.2" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="328.8" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">13</text>
+<text x="374.0" y="335.2" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COL2</text>
+<text x="400.0" y="335.2" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_COL2</text>
+<line x1="380.0" y1="360.1" x2="396.0" y2="360.1" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="356.6" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">14</text>
+<text x="374.0" y="363.1" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COL3</text>
+<text x="400.0" y="363.1" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_COL3</text>
+<line x1="380.0" y1="388.0" x2="396.0" y2="388.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="384.0" y="384.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">15</text>
+<text x="374.0" y="391.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COL4</text>
+<text x="400.0" y="391.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="start">K_COL4</text>
+<rect x="485.0" y="120.0" width="590.0" height="285.0" rx="6" ry="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+<rect x="485.0" y="120.0" width="590.0" height="28.0" rx="5" ry="5" fill="#0f766e" stroke="#0f766e" stroke-width="1.4"/>
+<text x="499.0" y="139.0" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="start">18× KAILH CHOC 25gf SWITCH MATRIX (SW1..SW18 — CPG135001D09-PURPZ)</text>
+<text x="501.0" y="168.0" font-family="sans-serif" font-size="9.2" font-weight="bold" fill="#b45309" text-anchor="start">TOP WING (8 MELODY / CHORD — AMBER)</text>
+<text x="501.0" y="286.0" font-family="sans-serif" font-size="9.2" font-weight="bold" fill="#0369a1" text-anchor="start">BOTTOM WING (8 BEAT-SEQ / BASS — CYAN)</text>
+<text x="953.0" y="168.0" font-family="sans-serif" font-size="9.0" font-weight="bold" fill="#475569" text-anchor="start">MODE ACCENT</text>
+<rect x="501.0" y="178.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="509.0" y="194.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW1</text>
+<text x="591.0" y="194.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R0/C0</text>
+<text x="550.0" y="209.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D1 SK6812</text>
+<rect x="609.0" y="178.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="617.0" y="194.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW2</text>
+<text x="699.0" y="194.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R0/C1</text>
+<text x="658.0" y="209.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D2 SK6812</text>
+<rect x="717.0" y="178.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="725.0" y="194.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW3</text>
+<text x="807.0" y="194.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R0/C2</text>
+<text x="766.0" y="209.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D3 SK6812</text>
+<rect x="825.0" y="178.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="833.0" y="194.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW4</text>
+<text x="915.0" y="194.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R0/C3</text>
+<text x="874.0" y="209.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D4 SK6812</text>
+<rect x="501.0" y="224.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="509.0" y="240.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW5</text>
+<text x="591.0" y="240.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R1/C0</text>
+<text x="550.0" y="255.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D5 SK6812</text>
+<rect x="609.0" y="224.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="617.0" y="240.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW6</text>
+<text x="699.0" y="240.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R1/C1</text>
+<text x="658.0" y="255.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D6 SK6812</text>
+<rect x="717.0" y="224.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="725.0" y="240.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW7</text>
+<text x="807.0" y="240.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R1/C2</text>
+<text x="766.0" y="255.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D7 SK6812</text>
+<rect x="825.0" y="224.0" width="98.0" height="38.0" rx="4" ry="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+<text x="833.0" y="240.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW8</text>
+<text x="915.0" y="240.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R1/C3</text>
+<text x="874.0" y="255.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#d97706" text-anchor="middle">D8 SK6812</text>
+<rect x="501.0" y="298.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="509.0" y="314.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW9</text>
+<text x="591.0" y="314.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R2/C0</text>
+<text x="550.0" y="329.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D9 SK6812</text>
+<rect x="609.0" y="298.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="617.0" y="314.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW10</text>
+<text x="699.0" y="314.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R2/C1</text>
+<text x="658.0" y="329.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D10 SK6812</text>
+<rect x="717.0" y="298.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="725.0" y="314.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW11</text>
+<text x="807.0" y="314.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R2/C2</text>
+<text x="766.0" y="329.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D11 SK6812</text>
+<rect x="825.0" y="298.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="833.0" y="314.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW12</text>
+<text x="915.0" y="314.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R2/C3</text>
+<text x="874.0" y="329.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D12 SK6812</text>
+<rect x="501.0" y="344.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="509.0" y="360.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW13</text>
+<text x="591.0" y="360.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R3/C0</text>
+<text x="550.0" y="375.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D13 SK6812</text>
+<rect x="609.0" y="344.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="617.0" y="360.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW14</text>
+<text x="699.0" y="360.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R3/C1</text>
+<text x="658.0" y="375.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D14 SK6812</text>
+<rect x="717.0" y="344.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="725.0" y="360.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW15</text>
+<text x="807.0" y="360.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R3/C2</text>
+<text x="766.0" y="375.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D15 SK6812</text>
+<rect x="825.0" y="344.0" width="98.0" height="38.0" rx="4" ry="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="833.0" y="360.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW16</text>
+<text x="915.0" y="360.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R3/C3</text>
+<text x="874.0" y="375.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#0284c7" text-anchor="middle">D16 SK6812</text>
+<rect x="951.0" y="178.0" width="98.0" height="38.0" rx="4" ry="4" fill="#f1f5f9" stroke="#334155" stroke-width="1.4"/>
+<text x="959.0" y="194.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW17</text>
+<text x="1041.0" y="194.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R0/C4</text>
+<text x="1000.0" y="209.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#334155" text-anchor="middle">D17 SK6812</text>
+<rect x="951.0" y="298.0" width="98.0" height="38.0" rx="4" ry="4" fill="#f1f5f9" stroke="#334155" stroke-width="1.4"/>
+<text x="959.0" y="314.0" font-family="monospace" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="start">SW18</text>
+<text x="1041.0" y="314.0" font-family="monospace" font-size="8.2" font-weight="normal" fill="#475569" text-anchor="end">R1/C4</text>
+<text x="1000.0" y="329.0" font-family="monospace" font-size="7.8" font-weight="bold" fill="#334155" text-anchor="middle">D18 SK6812</text>
+<rect x="110.0" y="445.0" width="1020.0" height="210.0" rx="6" ry="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<rect x="110.0" y="445.0" width="1020.0" height="28.0" rx="5" ry="5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="124.0" y="464.0" font-family="sans-serif" font-size="11.2" font-weight="bold" fill="#ffffff" text-anchor="start">18× SK6812-MINI-E REVERSE-MOUNT RGB DAISY-CHAIN — SINGLE GPIO 33 (R23 = 330 Ω SERIES DAMPING)</text>
+<text x="128.0" y="497.0" font-family="monospace" font-size="9.1" font-weight="bold" fill="#1e3a8a" text-anchor="start">LED_DATA (GPIO33) ─[R23 330Ω]─→ D1 .. D9 (Top Wing) ─[W1/W2]─→ D10 .. D18 (Bottom Wing)  [180° flip remaps FW color]</text>
+<rect x="134.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="148.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="184.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D1</text>
+<text x="184.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="218.0" y1="540.0" x2="242.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="242.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="256.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="292.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D2</text>
+<text x="292.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="326.0" y1="540.0" x2="350.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="350.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="364.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="400.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D3</text>
+<text x="400.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="434.0" y1="540.0" x2="458.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="458.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="472.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="508.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D4</text>
+<text x="508.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="542.0" y1="540.0" x2="566.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="566.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="580.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="616.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D5</text>
+<text x="616.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="650.0" y1="540.0" x2="674.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="674.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="688.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="724.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D6</text>
+<text x="724.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="758.0" y1="540.0" x2="782.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="782.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="796.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="832.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D7</text>
+<text x="832.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="866.0" y1="540.0" x2="890.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="890.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="904.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="940.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D8</text>
+<text x="940.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="974.0" y1="540.0" x2="998.0" y2="540.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="998.0" y="517.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.8"/>
+<circle cx="1012.0" cy="540.0" r="6.0" fill="#f59e0b" stroke="none" stroke-width="0"/>
+<text x="1048.0" y="536.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D9</text>
+<text x="1048.0" y="552.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<rect x="134.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="148.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="184.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D10</text>
+<text x="184.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="218.0" y1="608.0" x2="242.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="242.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="256.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="292.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D11</text>
+<text x="292.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="326.0" y1="608.0" x2="350.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="350.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="364.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="400.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D12</text>
+<text x="400.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="434.0" y1="608.0" x2="458.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="458.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="472.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="508.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D13</text>
+<text x="508.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="542.0" y1="608.0" x2="566.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="566.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="580.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="616.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D14</text>
+<text x="616.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="650.0" y1="608.0" x2="674.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="674.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="688.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="724.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D15</text>
+<text x="724.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="758.0" y1="608.0" x2="782.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="782.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="796.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="832.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D16</text>
+<text x="832.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="866.0" y1="608.0" x2="890.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="890.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="904.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="940.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D17</text>
+<text x="940.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<line x1="974.0" y1="608.0" x2="998.0" y2="608.0" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="998.0" y="585.0" width="84.0" height="46.0" rx="4" ry="4" fill="#f8fafc" stroke="#06b6d4" stroke-width="1.8"/>
+<circle cx="1012.0" cy="608.0" r="6.0" fill="#06b6d4" stroke="none" stroke-width="0"/>
+<text x="1048.0" y="604.0" font-family="monospace" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">D18</text>
+<text x="1048.0" y="620.0" font-family="monospace" font-size="8" font-weight="normal" fill="#475569" text-anchor="middle">SK6812</text>
+<rect x="1308.0" y="128.0" width="225.0" height="122.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="1305.0" y="125.0" width="225.0" height="122.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="1305.0" y="125.0" width="225.0" height="30.0" rx="4" ry="4" fill="#1d4ed8" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="1305.0" y="143.0" width="225.0" height="12.0" fill="#1d4ed8" stroke="none" stroke-width="1.4"/>
+<text x="1313.0" y="139.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">ENC1</text>
+<text x="1522.0" y="139.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">EC11J1525402</text>
+<text x="1313.0" y="150.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">Cobalt Ring: VOICE/KEY/SCALE</text>
+<line x1="1289.0" y1="165.0" x2="1305.0" y2="165.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1301.0" y="161.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">1</text>
+<text x="1311.0" y="168.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">A</text>
+<text x="1285.0" y="168.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">ENC_TOP_A (IO38)</text>
+<line x1="1289.0" y1="200.0" x2="1305.0" y2="200.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1301.0" y="196.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">2</text>
+<text x="1311.0" y="203.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">B</text>
+<text x="1285.0" y="203.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">ENC_TOP_B (IO39)</text>
+<line x1="1289.0" y1="235.0" x2="1305.0" y2="235.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1301.0" y="231.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">3</text>
+<text x="1311.0" y="238.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">SW</text>
+<text x="1285.0" y="238.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">ENC_TOP_SW (IO40)</text>
+<line x1="1530.0" y1="165.0" x2="1546.0" y2="165.0" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1534.0" y="161.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">4</text>
+<text x="1524.0" y="168.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COM</text>
+<text x="1550.0" y="168.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="start">GND</text>
+<rect x="1308.0" y="278.0" width="225.0" height="122.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="1305.0" y="275.0" width="225.0" height="122.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="1305.0" y="275.0" width="225.0" height="30.0" rx="4" ry="4" fill="#ea580c" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="1305.0" y="293.0" width="225.0" height="12.0" fill="#ea580c" stroke="none" stroke-width="1.4"/>
+<text x="1313.0" y="289.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">ENC2</text>
+<text x="1522.0" y="289.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">EC11J1525402</text>
+<text x="1313.0" y="300.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">Orange Ring: BPM/VOL/LANE</text>
+<line x1="1289.0" y1="315.0" x2="1305.0" y2="315.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1301.0" y="311.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">1</text>
+<text x="1311.0" y="318.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">A</text>
+<text x="1285.0" y="318.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">ENC_BOT_A (IO41)</text>
+<line x1="1289.0" y1="350.0" x2="1305.0" y2="350.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1301.0" y="346.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">2</text>
+<text x="1311.0" y="353.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">B</text>
+<text x="1285.0" y="353.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">ENC_BOT_B (IO42)</text>
+<line x1="1289.0" y1="385.0" x2="1305.0" y2="385.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1301.0" y="381.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">3</text>
+<text x="1311.0" y="388.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">SW</text>
+<text x="1285.0" y="388.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#047857" text-anchor="end">ENC_BOT_SW (IO44)</text>
+<line x1="1530.0" y1="315.0" x2="1546.0" y2="315.0" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1534.0" y="311.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">4</text>
+<text x="1524.0" y="318.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">COM</text>
+<text x="1550.0" y="318.0" font-family="monospace" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="start">GND</text>
+<rect x="1213.0" y="448.0" width="170.0" height="215.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="1210.0" y="445.0" width="170.0" height="215.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="1210.0" y="445.0" width="170.0" height="30.0" rx="4" ry="4" fill="#334155" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="1210.0" y="463.0" width="170.0" height="12.0" fill="#334155" stroke="none" stroke-width="1.4"/>
+<text x="1218.0" y="459.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">J5A</text>
+<text x="1372.0" y="459.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">1-84952-0</text>
+<text x="1218.0" y="470.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">Spine → Top</text>
+<line x1="1380.0" y1="485.0" x2="1396.0" y2="485.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="481.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">1</text>
+<text x="1374.0" y="488.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">+3V3</text>
+<line x1="1380.0" y1="503.1" x2="1396.0" y2="503.1" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="499.6" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">2</text>
+<text x="1374.0" y="506.1" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">GND</text>
+<line x1="1380.0" y1="521.2" x2="1396.0" y2="521.2" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="517.7" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">3</text>
+<text x="1374.0" y="524.2" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">R0</text>
+<line x1="1380.0" y1="539.3" x2="1396.0" y2="539.3" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="535.8" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">4</text>
+<text x="1374.0" y="542.3" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">R1</text>
+<line x1="1380.0" y1="557.4" x2="1396.0" y2="557.4" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="553.9" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">5</text>
+<text x="1374.0" y="560.4" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C0</text>
+<line x1="1380.0" y1="575.6" x2="1396.0" y2="575.6" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="572.1" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">6</text>
+<text x="1374.0" y="578.6" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C1</text>
+<line x1="1380.0" y1="593.7" x2="1396.0" y2="593.7" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="590.2" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">7</text>
+<text x="1374.0" y="596.7" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C2</text>
+<line x1="1380.0" y1="611.8" x2="1396.0" y2="611.8" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="608.3" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">8</text>
+<text x="1374.0" y="614.8" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C3</text>
+<line x1="1380.0" y1="629.9" x2="1396.0" y2="629.9" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="626.4" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">9</text>
+<text x="1374.0" y="632.9" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">LED</text>
+<line x1="1380.0" y1="648.0" x2="1396.0" y2="648.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="644.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">10</text>
+<text x="1374.0" y="651.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ENC_T</text>
+<rect x="1518.0" y="448.0" width="170.0" height="215.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="1515.0" y="445.0" width="170.0" height="215.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="1515.0" y="445.0" width="170.0" height="30.0" rx="4" ry="4" fill="#334155" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="1515.0" y="463.0" width="170.0" height="12.0" fill="#334155" stroke="none" stroke-width="1.4"/>
+<text x="1523.0" y="459.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">J5B</text>
+<text x="1677.0" y="459.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">1-84952-0</text>
+<text x="1523.0" y="470.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">Top Wing</text>
+<line x1="1499.0" y1="485.0" x2="1515.0" y2="485.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="481.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">1</text>
+<text x="1521.0" y="488.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">+3V3</text>
+<line x1="1499.0" y1="503.1" x2="1515.0" y2="503.1" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="499.6" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">2</text>
+<text x="1521.0" y="506.1" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">GND</text>
+<line x1="1499.0" y1="521.2" x2="1515.0" y2="521.2" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="517.7" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">3</text>
+<text x="1521.0" y="524.2" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">R0</text>
+<line x1="1499.0" y1="539.3" x2="1515.0" y2="539.3" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="535.8" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">4</text>
+<text x="1521.0" y="542.3" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">R1</text>
+<line x1="1499.0" y1="557.4" x2="1515.0" y2="557.4" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="553.9" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">5</text>
+<text x="1521.0" y="560.4" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C0</text>
+<line x1="1499.0" y1="575.6" x2="1515.0" y2="575.6" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="572.1" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">6</text>
+<text x="1521.0" y="578.6" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C1</text>
+<line x1="1499.0" y1="593.7" x2="1515.0" y2="593.7" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="590.2" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">7</text>
+<text x="1521.0" y="596.7" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C2</text>
+<line x1="1499.0" y1="611.8" x2="1515.0" y2="611.8" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="608.3" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">8</text>
+<text x="1521.0" y="614.8" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C3</text>
+<line x1="1499.0" y1="629.9" x2="1515.0" y2="629.9" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="626.4" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">9</text>
+<text x="1521.0" y="632.9" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">LED</text>
+<line x1="1499.0" y1="648.0" x2="1515.0" y2="648.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="644.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">10</text>
+<text x="1521.0" y="651.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">ENC_T</text>
+<line x1="1380.0" y1="485.0" x2="1515.0" y2="485.0" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="503.1" x2="1515.0" y2="503.1" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="521.2" x2="1515.0" y2="521.2" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="539.3" x2="1515.0" y2="539.3" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="557.4" x2="1515.0" y2="557.4" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="575.5" x2="1515.0" y2="575.5" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="593.6" x2="1515.0" y2="593.6" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="611.7" x2="1515.0" y2="611.7" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="629.8" x2="1515.0" y2="629.8" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="647.9" x2="1515.0" y2="647.9" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="1400.0" y="422.0" width="77.5" height="15.8" rx="3" ry="3" fill="#1d4ed8" stroke="none" stroke-width="1.4"/>
+<text x="1438.7" y="433.3" font-family="sans-serif" font-size="8.8" font-weight="bold" fill="#ffffff" text-anchor="middle">W1: 15mm FFC</text>
+<rect x="1213.0" y="703.0" width="170.0" height="215.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="1210.0" y="700.0" width="170.0" height="215.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="1210.0" y="700.0" width="170.0" height="30.0" rx="4" ry="4" fill="#334155" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="1210.0" y="718.0" width="170.0" height="12.0" fill="#334155" stroke="none" stroke-width="1.4"/>
+<text x="1218.0" y="714.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">J6A</text>
+<text x="1372.0" y="714.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">1-84952-0</text>
+<text x="1218.0" y="725.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">Spine → Bot</text>
+<line x1="1380.0" y1="740.0" x2="1396.0" y2="740.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="736.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">1</text>
+<text x="1374.0" y="743.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">+3V3</text>
+<line x1="1380.0" y1="758.1" x2="1396.0" y2="758.1" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="754.6" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">2</text>
+<text x="1374.0" y="761.1" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">GND</text>
+<line x1="1380.0" y1="776.2" x2="1396.0" y2="776.2" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="772.7" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">3</text>
+<text x="1374.0" y="779.2" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">R2</text>
+<line x1="1380.0" y1="794.3" x2="1396.0" y2="794.3" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="790.8" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">4</text>
+<text x="1374.0" y="797.3" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">R3</text>
+<line x1="1380.0" y1="812.4" x2="1396.0" y2="812.4" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="808.9" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">5</text>
+<text x="1374.0" y="815.4" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C0</text>
+<line x1="1380.0" y1="830.6" x2="1396.0" y2="830.6" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="827.1" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">6</text>
+<text x="1374.0" y="833.6" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C1</text>
+<line x1="1380.0" y1="848.7" x2="1396.0" y2="848.7" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="845.2" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">7</text>
+<text x="1374.0" y="851.7" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">C4</text>
+<line x1="1380.0" y1="866.8" x2="1396.0" y2="866.8" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="863.3" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">8</text>
+<text x="1374.0" y="869.8" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">LED_D9</text>
+<line x1="1380.0" y1="884.9" x2="1396.0" y2="884.9" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="881.4" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">9</text>
+<text x="1374.0" y="887.9" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ENC_BA</text>
+<line x1="1380.0" y1="903.0" x2="1396.0" y2="903.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1384.0" y="899.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="start">10</text>
+<text x="1374.0" y="906.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="end">ENC_BB</text>
+<rect x="1518.0" y="703.0" width="170.0" height="215.0" rx="4" ry="4" fill="#cbd5e1" stroke="none" stroke-width="1.4"/>
+<rect x="1515.0" y="700.0" width="170.0" height="215.0" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<rect x="1515.0" y="700.0" width="170.0" height="30.0" rx="4" ry="4" fill="#334155" stroke="#0f172a" stroke-width="1.1"/>
+<rect x="1515.0" y="718.0" width="170.0" height="12.0" fill="#334155" stroke="none" stroke-width="1.4"/>
+<text x="1523.0" y="714.0" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="start">J6B</text>
+<text x="1677.0" y="714.0" font-family="monospace" font-size="9.2" font-weight="normal" fill="#e2e8f0" text-anchor="end">1-84952-0</text>
+<text x="1523.0" y="725.0" font-family="monospace" font-size="8.4" font-weight="bold" fill="#fde68a" text-anchor="start">Bot Wing</text>
+<line x1="1499.0" y1="740.0" x2="1515.0" y2="740.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="736.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">1</text>
+<text x="1521.0" y="743.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">+3V3</text>
+<line x1="1499.0" y1="758.1" x2="1515.0" y2="758.1" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="754.6" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">2</text>
+<text x="1521.0" y="761.1" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">GND</text>
+<line x1="1499.0" y1="776.2" x2="1515.0" y2="776.2" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="772.7" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">3</text>
+<text x="1521.0" y="779.2" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">R2</text>
+<line x1="1499.0" y1="794.3" x2="1515.0" y2="794.3" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="790.8" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">4</text>
+<text x="1521.0" y="797.3" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">R3</text>
+<line x1="1499.0" y1="812.4" x2="1515.0" y2="812.4" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="808.9" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">5</text>
+<text x="1521.0" y="815.4" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C0</text>
+<line x1="1499.0" y1="830.6" x2="1515.0" y2="830.6" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="827.1" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">6</text>
+<text x="1521.0" y="833.6" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C1</text>
+<line x1="1499.0" y1="848.7" x2="1515.0" y2="848.7" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="845.2" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">7</text>
+<text x="1521.0" y="851.7" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">C4</text>
+<line x1="1499.0" y1="866.8" x2="1515.0" y2="866.8" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="863.3" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">8</text>
+<text x="1521.0" y="869.8" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">LED_D9</text>
+<line x1="1499.0" y1="884.9" x2="1515.0" y2="884.9" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="881.4" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">9</text>
+<text x="1521.0" y="887.9" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">ENC_BA</text>
+<line x1="1499.0" y1="903.0" x2="1515.0" y2="903.0" stroke="#047857" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1511.0" y="899.5" font-family="monospace" font-size="7.8" font-weight="normal" fill="#475569" text-anchor="end">10</text>
+<text x="1521.0" y="906.0" font-family="monospace" font-size="8.8" font-weight="bold" fill="#0f172a" text-anchor="start">ENC_BB</text>
+<line x1="1380.0" y1="740.0" x2="1515.0" y2="740.0" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="758.1" x2="1515.0" y2="758.1" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="776.2" x2="1515.0" y2="776.2" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="794.3" x2="1515.0" y2="794.3" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="812.4" x2="1515.0" y2="812.4" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="830.5" x2="1515.0" y2="830.5" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="848.6" x2="1515.0" y2="848.6" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="866.7" x2="1515.0" y2="866.7" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="884.8" x2="1515.0" y2="884.8" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1380.0" y1="902.9" x2="1515.0" y2="902.9" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="1400.0" y="677.0" width="77.5" height="15.8" rx="3" ry="3" fill="#1d4ed8" stroke="none" stroke-width="1.4"/>
+<text x="1438.7" y="688.3" font-family="sans-serif" font-size="8.8" font-weight="bold" fill="#ffffff" text-anchor="middle">W2: 15mm FFC</text>
+<rect x="110.0" y="705.0" width="1020.0" height="128.0" rx="5" ry="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="110.0" y="705.0" width="1020.0" height="24.0" rx="4" ry="4" fill="#0f766e" stroke="#0f766e" stroke-width="1"/>
+<rect x="110.0" y="719.0" width="1020.0" height="10.0" fill="#0f766e" stroke="none" stroke-width="1.4"/>
+<text x="122.0" y="721.0" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="start">3-PANEL CANTED WING ERGONOMICS, FFC BEND RADIUS &amp; 180° AMBIDEXTROUS FLIP</text>
+<text x="122.0" y="746.0" font-family="sans-serif" font-size="9.6" font-weight="normal" fill="#134e4a" text-anchor="start">• 3-Panel Assembly: 4L 1.2 mm ENIG Spine + 2× 2L 1.0 mm Canted Wings joined by W1/W2 Wurth 687610015002 10-pin 0.5 mm FFC jumpers.</text>
+<text x="122.0" y="762.0" font-family="sans-serif" font-size="9.6" font-weight="normal" fill="#134e4a" text-anchor="start">• Bend Safety: R = 4.0 mm static 15° cant bend — zero flex fatigue, infinite mechanical life across panel fold seams.</text>
+<text x="122.0" y="778.0" font-family="sans-serif" font-size="9.6" font-weight="normal" fill="#134e4a" text-anchor="start">• Low Z-Stack: Alps EC11J1525402 (4.5 mm SMD) + Kailh Choc 25gf + 0.5 mm O-rings keep total wing height &lt;= 16 mm.</text>
+<text x="122.0" y="794.0" font-family="sans-serif" font-size="9.6" font-weight="normal" fill="#134e4a" text-anchor="start">• True 180° L/R Flip: Single GPIO33 RGB chain remaps visual Top=Amber / Bottom=Cyan/Orange dynamically when SW_HAND changes.</text>
+<rect x="1342" y="1038" width="430" height="74" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="1342" y1="1064" x2="1772" y2="1064" stroke="#334155" stroke-width="1"/>
+<line x1="1342" y1="1088" x2="1772" y2="1088" stroke="#334155" stroke-width="1"/>
+<line x1="1622" y1="1064" x2="1622" y2="1112" stroke="#334155" stroke-width="1"/>
+<text x="1354" y="1056" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">PowerChord OMNI-GLOVE — REV S.1 PRO</text>
+<text x="1354" y="1080" font-family="monospace" font-size="10" fill="#334155">Project: omni_glove_rev_s1.kicad_pro</text>
+<text x="1632" y="1080" font-family="monospace" font-size="10" font-weight="bold" fill="#1e3a8a">SHEET 4/5</text>
+<text x="1354" y="1104" font-family="monospace" font-size="10" fill="#475569">KiCad 8.0 (v20231120) | 2026-12-27</text>
+<text x="1632" y="1104" font-family="monospace" font-size="10" font-weight="bold" fill="#15803d">ERC: VERIFIED</text>
+</svg>

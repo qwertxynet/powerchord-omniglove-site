@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GloveStudio REV S.1 — Stylophone × TE EP-133</title>
+  <style>
+    :root {
+      --bondi-edge: #0a6e91;
+      --pcb: #0d4b29;
+      --pcb-line: #1a6d3e;
+      --snow: #f1eee7;
+      --te-gray: #d2d0c8;
+      --beige: #e4d8bd;
+      --beige-top: #f2e9d4;
+      --slate: #22272f;
+      --slate-top: #343b46;
+      --cobalt: #1648c4;
+      --orange: #e83d0d;
+      --amber: #ff9e1b;
+      --cyan: #24d2ff;
+      --mint: #3ef29e;
+    }
+    * { box-sizing: border-box; font-family: "Courier New", ui-monospace, monospace; }
+    body {
+      margin: 0; padding: 18px 14px 40px;
+      background: radial-gradient(circle at 30% 10%, #eae5dc, #cbc3b5);
+      color: #1c2228; display: flex; flex-direction: column; align-items: center; gap: 14px;
+    }
+    .deck-shell {
+      width: 100%; max-width: 1040px; border-radius: 26px; padding: 13px;
+      background: linear-gradient(155deg, rgba(22,168,216,0.72), rgba(7,108,146,0.86));
+      border: 2px solid rgba(255,255,255,0.55);
+      box-shadow: 0 22px 48px rgba(24,42,52,0.28), inset 0 2px 12px rgba(255,255,255,0.55);
+    }
+    .pcb-inner {
+      background-color: var(--pcb);
+      background-image: linear-gradient(var(--pcb-line) 1px, transparent 1px), linear-gradient(90deg, var(--pcb-line) 1px, transparent 1px);
+      background-size: 28px 28px;
+      border-radius: 18px; padding: 15px; border: 2px solid #09351d;
+      box-shadow: inset 0 0 28px rgba(0,0,0,0.45); color: #e9f2e6;
+    }
+    .silk-top {
+      display: flex; justify-content: space-between; font-size: 0.68rem;
+      letter-spacing: 0.08em; color: rgba(240,242,226,0.8); margin-bottom: 10px;
+    }
+    .main-grid { display: grid; grid-template-columns: 1fr 270px; gap: 14px; }
+    @media (max-width: 860px) { .main-grid { grid-template-columns: 1fr; } }
+
+    .harmonic-deck { display: flex; flex-direction: column; gap: 8px; }
+    .split-lbl { display: flex; justify-content: space-between; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.09em; }
+    .rail { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+    .key {
+      border-radius: 7px; padding: 8px 2px; cursor: pointer; font-weight: 800;
+      display: flex; flex-direction: column; align-items: center; gap: 1px;
+      border: 2px solid #8a7b5c; border-bottom-width: 4px; font-size: 0.74rem;
+    }
+    .key small { font-size: 0.56rem; opacity: 0.75; }
+    .key.melody { background: linear-gradient(180deg, var(--beige-top), var(--beige)); color: #241f18; }
+    .key.melody.golden { border-color: #d69422; box-shadow: 0 0 11px rgba(255,158,27,0.52); }
+    .key.melody.active { background: linear-gradient(180deg, #ffe0a0, var(--amber)); transform: translateY(2px); }
+    .key.seq { background: linear-gradient(180deg, var(--slate-top), var(--slate)); color: #dff8ff; border-color: #16485b; border-bottom-color: #10141a; }
+    .key.seq.mint-on { border-color: var(--mint); box-shadow: 0 0 11px rgba(62,242,158,0.65); color: var(--mint); }
+    .key.seq.cyan-on { border-color: var(--cyan); box-shadow: 0 0 10px rgba(36,210,255,0.55); color: #9ff0ff; }
+    .key.seq.org-on { border-color: var(--orange); box-shadow: 0 0 11px rgba(232,61,13,0.7); color: #ffb399; }
+    .key.seq.playhead { background: linear-gradient(180deg, #ffd083, var(--amber)); color: #191003; }
+
+    /* Etched Gold 15-Key Staggered Stylophone Piano-Strip */
+    .stylo-bezel {
+      background: linear-gradient(180deg, #9d5b28, #d89b4a, #7d461d);
+      padding: 6px; border-radius: 10px; border: 1px solid #f0c97e;
+    }
+    .stylo-plate {
+      position: relative; background: #12100d; border-radius: 6px;
+      height: 112px; padding: 6px; user-select: none; touch-action: none;
+    }
+    .stylo-nat-row { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; height: 100%; }
+    .stylo-key {
+      background: linear-gradient(180deg, #f6d77d 0%, #c99630 55%, #8f6415 100%);
+      border: 1px solid #6b4910; border-radius: 3px; cursor: crosshair;
+      display: flex; align-items: flex-end; justify-content: center; padding-bottom: 5px;
+      font-size: 0.65rem; font-weight: 800; color: #2a1b04;
+    }
+    .stylo-key.harp { background: linear-gradient(180deg, #b8ffd9 0%, #37c985 55%, #167a4e 100%); color: #052114; border-color: #0d4a30; }
+    .stylo-key.lit { background: linear-gradient(180deg, #fff5c8, var(--amber)) !important; box-shadow: 0 0 18px var(--amber); }
+    .stylo-sharp {
+      position: absolute; top: 6px; width: 6.4%; height: 50%; z-index: 2;
+      background: linear-gradient(180deg, #dfb14d 0%, #a87420 65%, #6f490d 100%);
+      border: 1px solid #2a1b04; border-radius: 3px; cursor: crosshair;
+      display: flex; align-items: flex-end; justify-content: center; padding-bottom: 3px;
+      font-size: 0.52rem; font-weight: 800; color: #1a1002;
+    }
+    .stylo-sharp.lit { background: var(--orange); color: #fff; box-shadow: 0 0 14px var(--orange); }
+
+    .tail-panel { display: flex; flex-direction: column; gap: 8px; }
+    .oled-row { display: grid; grid-template-columns: 1fr 68px; gap: 8px; }
+    .oled {
+      background: #090807; color: var(--amber); border: 3px solid #222; border-radius: 8px;
+      padding: 8px; min-height: 118px; display: flex; flex-direction: column; justify-content: space-between; font-weight: 700;
+    }
+    .oled-top { display: flex; justify-content: space-between; font-size: 0.62rem; }
+    .oled-top .bpm { color: var(--orange); } .oled-top .tag { color: var(--cyan); }
+    .oled-chord { font-size: 1.9rem; line-height: 1.0; text-shadow: 0 0 10px rgba(255,158,27,0.7); }
+    .oled-sub { font-size: 0.6rem; display: flex; justify-content: space-between; color: #ff6b42; }
+    .te-spk {
+      background: var(--te-gray); border-radius: 8px; border: 2px solid #8c8a84;
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; padding: 10px 8px; align-content: center;
+    }
+    .te-spk i { width: 6px; height: 6px; border-radius: 50%; background: #191a1c; display: block; margin: auto; }
+
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .accent-btn {
+      border: 2px solid rgba(255,255,255,0.28); border-bottom-width: 4px; border-radius: 8px;
+      padding: 8px 4px; color: #fff; font-weight: 800; font-size: 0.68rem; cursor: pointer;
+    }
+    .cobalt { background: linear-gradient(180deg, #3468e6, var(--cobalt)); border-bottom-color: #0d2b78; }
+    .orange { background: linear-gradient(180deg, #ff6233, var(--orange)); border-bottom-color: #8f2104; }
+    .tool-btn, select, input[type="number"] {
+      background: #fff; border: 1px solid #a8a296; border-radius: 7px; padding: 5px 8px; font-size: 0.72rem; font-weight: 700; cursor: pointer;
+    }
+    .eq-base {
+      margin-top: 10px; background: var(--snow); border-radius: 14px; padding: 9px 14px;
+      display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; border: 1px solid #cbc4b6;
+    }
+    .controls-wrap {
+      width: 100%; max-width: 1040px; background: var(--snow); border: 1px solid #c9c2b2;
+      border-radius: 18px; padding: 14px 18px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px;
+    }
+    @media (max-width: 780px) { .controls-wrap { grid-template-columns: 1fr; } }
+    .flex-row { display: grid; grid-template-columns: 152px 1fr 48px; gap: 8px; align-items: center; font-size: 0.74rem; margin-bottom: 5px; }
+    input[type="range"] { accent-color: var(--orange); }
+  </style>
+</head>
+<body>
+  <div class="deck-shell">
+    <div class="pcb-inner">
+      <div class="silk-top">
+        <span>OMNI-GLOVE REV S.1 // STYLOPHONE × TE EP-133 × iMAC G3</span>
+        <span>BRASS STYLUS DOCKED · COMPRESSION HALF-GLOVE READY</span>
+      </div>
+      <div class="main-grid">
+        <div class="harmonic-deck">
+          <div class="split-lbl" style="color:#ffd48f"><span>▲ TOP HALF: CHORDS + ETCHED GOLD STYLOPHONE</span><span id="topModeTag">STYLO LEAD (SCALE-LOCK ON)</span></div>
+          <div class="rail" id="topRail"></div>
+          <div class="stylo-bezel"><div class="stylo-plate" id="styloPlate"><div class="stylo-nat-row" id="natRow"></div></div></div>
+          <div class="rail" id="botRail"></div>
+          <div class="split-lbl" style="color:#8eeeff"><span id="botModeTag">▼ BOTTOM: LIVE BEAT &amp; SEQUENCER</span><span id="pbTag">PITCH BEND: +0.00 st</span></div>
+        </div>
+        <div class="tail-panel">
+          <div class="oled-row">
+            <div class="oled">
+              <div class="oled-top"><span class="bpm" id="oledBpm">[R] 115</span><span class="tag" id="oledMode">STYLO</span><span id="oledScore">0420</span></div>
+              <div class="oled-chord" id="oledChord">C</div>
+              <div class="oled-sub"><span id="oledSub">GRV: OM-84</span><span id="oledPb">PB +0.0</span></div>
+            </div>
+            <div class="te-spk" id="teSpk" title="TE EP-133 Dot-Matrix Speaker"></div>
+          </div>
+          <div class="btn-row">
+            <button class="accent-btn cobalt" id="btnModeT">MODE_T: STYLO</button>
+            <button class="accent-btn orange" id="btnModeB">MODE_B: LIVE</button>
+          </div>
+          <div class="btn-row">
+            <button class="tool-btn" id="btnLock">SCALE-LOCK: ON</button>
+            <button class="tool-btn" id="btnFlip">FLIP L ⇄ R</button>
+          </div>
+          <div class="btn-row">
+            <button class="tool-btn" id="btnMidi">MIDI OUT</button>
+            <button class="tool-btn" id="btnExport">EXPORT JSON</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="eq-base">
+      <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+        <label style="font-size:0.72rem; font-weight:700;">Groove: <select id="grooveSel"></select></label>
+        <label style="font-size:0.72rem; font-weight:700;">Key: <select id="keySel"><option value="0">C</option><option value="2">D</option><option value="4">E</option><option value="5">F</option><option value="7">G</option><option value="9">A</option></select></label>
+        <label style="font-size:0.72rem; font-weight:700;">BPM: <input id="bpmIn" type="number" min="55" max="180" value="115" style="width:58px" /></label>
+        <label style="font-size:0.72rem; font-weight:700;">Voice: <select id="voiceSel"><option value="stylo">Stylophone Buzz</option><option value="harp">OM-84 Harp</option><option value="chip">8-Bit Pulse</option><option value="pad">Warm Pad</option></select></label>
+      </div>
+      <span style="font-size:0.7rem; font-weight:700; color:#555;">⚡ Drag Stylophone keys with mouse/touch!</span>
+    </div>
+  </div>
+
+  <div class="controls-wrap">
+    <div>
+      <strong style="display:block; margin-bottom:8px; font-size:0.84rem;">Dual-Role Compression Half-Glove + Pitch Bend</strong>
+      <div class="flex-row"><span>Thumb (Sustain)</span><input id="f0" type="range" min="0" max="100" value="10"/><span id="v0">10%</span></div>
+      <div class="flex-row"><span>Index (7th/Filter)</span><input id="f1" type="range" min="0" max="100" value="0"/><span id="v1">0%</span></div>
+      <div class="flex-row"><span>Middle (PITCH BEND!)</span><input id="f2" type="range" min="0" max="100" value="0"/><span id="v2">0%</span></div>
+      <div class="flex-row"><span>Ring (Par Min/Vib)</span><input id="f3" type="range" min="0" max="100" value="0"/><span id="v3">0%</span></div>
+      <div class="flex-row"><span>Pinky (+1 Oct)</span><input id="f4" type="range" min="0" max="100" value="0"/><span id="v4">0%</span></div>
+      <div class="flex-row"><span>Wrist Whammy Bend</span><input id="whammy" type="range" min="-100" max="100" value="0"/><span id="vWham">0.0st</span></div>
+    </div>
+    <div style="font-size:0.74rem; line-height:1.5;">
+      <strong style="display:block; margin-bottom:6px; font-size:0.84rem;">Try It Right Now</strong>
+      • Slide across the <strong>15-key etched gold Stylophone strip</strong> for classic buzzy glides!<br/>
+      • Curl <strong>Middle (PITCH BEND)</strong> or drag <strong>Wrist Whammy</strong> to smoothly bend pitch live (also sends MIDI <code>0xE0</code>!).<br/>
+      • Tap <strong>MODE_T</strong> to switch between <strong>Stylophone Lead</strong> &amp; <strong>Omnichord Harp Strum</strong>.<br/>
+      • Tap <strong>B1 (PLAY)</strong>, hit <strong>B5 (MEM)</strong> to loop 4 chords, or tap <strong>MODE_B</strong> for an 8-step punch-in drum sequencer!
+    </div>
+  </div>
+
+  <script>
+    const TOP_KEYS = [
+      { lbl:"C", rom:"I★", root:0, q:"maj", g:true }, { lbl:"Dm", rom:"ii", root:2, q:"min", g:false },
+      { lbl:"Em", rom:"iii", root:4, q:"min", g:false }, { lbl:"F", rom:"IV★", root:5, q:"maj", g:true },
+      { lbl:"G", rom:"V★", root:7, q:"maj", g:true }, { lbl:"Am", rom:"vi★", root:9, q:"min", g:true },
+      { lbl:"B°", rom:"vii°", root:11, q:"dim", g:false }, { lbl:"Bb", rom:"bVII★", root:10, q:"maj", g:true }
+    ];
+    const LIVE_BTNS = [
+      { lbl:"PLAY", sub:"START" }, { lbl:"TAP", sub:"TEMPO" }, { lbl:"FILL", sub:"BAR-1" }, { lbl:"DROP", sub:"MUTE" },
+      { lbl:"MEM", sub:"4-BAR" },  { lbl:"DRM", sub:"MUTE" },  { lbl:"BAS", sub:"MUTE" },  { lbl:"GRV+", sub:"NEXT" }
+    ];
+    const NAT_LBL = ["C","D","E","F","G","A","B","C5","D5"];
+    const NAT_SEMI = [0,2,4,5,7,9,11,12,14];
+    const PENTA = [0,2,4,7,9,12,14,16,19];
+    const SHARPS = [
+      { lbl:"C#", semi:1, left:"7.8%" }, { lbl:"D#", semi:3, left:"18.7%" },
+      { lbl:"F#", semi:6, left:"40.5%" }, { lbl:"G#", semi:8, left:"51.4%" },
+      { lbl:"A#", semi:10, left:"62.3%" }, { lbl:"C#5", semi:13, left:"84.1%" }
+    ];
+    const GROOVES = [
+      { name:"OM-84 Rock", bpm:115, bd:"E0000000E0000080", sd:"0000D0000000D000", hh:"A6A6A6A6A6A6A6A6" },
+      { name:"Disco/Pop", bpm:122, bd:"F000F000F000F000", sd:"0000E0000000E000", hh:"6E6E6E6E6E6E6E6E" },
+      { name:"Trip-Hop", bpm:84, bd:"F000009000D00000", sd:"0000E0000000D008", hh:"9484948494849484" },
+      { name:"Lo-Fi Boom", bpm:88, bd:"F0000008A0000000", sd:"0000E0000000E004", hh:"8585858585858585" },
+      { name:"Chiptune", bpm:135, bd:"E000A000E000A080", sd:"0000E0000000E0A0", hh:"B6B6B6B6B6B6B6B6" },
+      { name:"Synthwave", bpm:110, bd:"F0000000F0000080", sd:"0000F0000000F000", hh:"A8A8A8A8A8A8A8A8" }
+    ];
+
+    let audioCtx = null, midiOut = null, selCol = 0, handRight = true, topMode = "STYLO", botMode = "LIVE", scaleLock = true;
+    let memRec = false, memPlay = false, memIdx = 0; const memSlots = [5,3,0,4];
+    const seqGrid = [[1,0,0,0,1,0,0,0],[0,0,1,0,0,0,1,0],[1,1,1,1,1,1,1,1]];
+    let beatTimer = null, step = 0, bar = 0, fillQ = false, dropOn = false, score = 420, dragging = false;
+    const flex = [0.1,0,0,0,0]; let whammy = 0;
+    const activeOscs = [];
+    const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
+    const ensureAudio = () => { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); };
+
+    function pitchBendSemis() {
+      const midBend = (topMode === "STYLO" && flex[2] > 0.1) ? ((flex[2] - 0.1) / 0.9) * 2.0 : 0.0;
+      return Math.max(-2.0, Math.min(2.0, midBend + whammy * 2.0));
+    }
+    function applyLiveBend() {
+      const st = pitchBendSemis();
+      document.getElementById("pbTag").textContent = `PITCH BEND: ${st>=0?"+":""}${st.toFixed(2)} st`;
+      document.getElementById("oledPb").textContent = `PB ${st>=0?"+":""}${st.toFixed(1)}`;
+      if (audioCtx) activeOscs.forEach((o) => { try { o.detune.setTargetAtTime(st * 100, audioCtx.currentTime, 0.02); } catch(e){} });
+      if (midiOut) { const v = Math.round(((st / 2.0) * 8191) + 8192); midiOut.send([0xE0, v & 0x7F, (v >> 7) & 0x7F]); }
+    }
+
+    function playTone(note, vel=0.22, dur=0.45) {
+      ensureAudio(); const t = audioCtx.currentTime;
+      const mode = document.getElementById("voiceSel").value;
+      const o = audioCtx.createOscillator(), f = audioCtx.createBiquadFilter(), g = audioCtx.createGain();
+      o.type = mode === "stylo" ? "sawtooth" : mode === "chip" ? "square" : mode === "pad" ? "sawtooth" : "triangle";
+      o.frequency.value = hz(note);
+      o.detune.value = pitchBendSemis() * 100;
+      f.type = "lowpass"; f.frequency.value = mode === "stylo" ? 2100 + flex[1]*2200 : mode === "pad" ? 1300 : 4200;
+      g.gain.setValueAtTime(0.001, t); g.gain.exponentialRampToValueAtTime(vel, t + 0.007); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+      o.connect(f).connect(g).connect(audioCtx.destination); o.start(t); o.stop(t + dur + 0.02);
+      activeOscs.push(o); o.onended = () => { const idx = activeOscs.indexOf(o); if (idx >= 0) activeOscs.splice(idx, 1); };
+    }
+    function playDrum(k, a) {
+      ensureAudio(); const t = audioCtx.currentTime;
+      if (k === "bd") {
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o.frequency.setValueAtTime(145, t); o.frequency.exponentialRampToValueAtTime(44, t + 0.11);
+        g.gain.setValueAtTime(0.32*a, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.14);
+        o.connect(g).connect(audioCtx.destination); o.start(t); o.stop(t + 0.16);
+      } else {
+        const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * (k==="sd"?0.1:0.03), audioCtx.sampleRate);
+        const d = buf.getChannelData(0); for (let i=0;i<d.length;i++) d[i]=Math.random()*2-1;
+        const s = audioCtx.createBufferSource(); s.buffer = buf;
+        const f = audioCtx.createBiquadFilter(); f.type = k==="sd"?"bandpass":"highpass"; f.frequency.value = k==="sd"?1800:6500;
+        const g = audioCtx.createGain(); g.gain.setValueAtTime((k==="sd"?0.17:0.08)*a, t); g.gain.exponentialRampToValueAtTime(0.001, t + (k==="sd"?0.1:0.03));
+        s.connect(f).connect(g).connect(audioCtx.destination); s.start(t);
+      }
+    }
+
+    function triggerStylo(isSharp, idx, el) {
+      const k = Number(document.getElementById("keySel").value), oct = flex[4] > 0.6 ? 12 : 0;
+      let note = 60 + k + oct;
+      if (topMode === "STYLO") {
+        note += isSharp ? SHARPS[idx].semi : (scaleLock ? PENTA[idx] : NAT_SEMI[idx]);
+      } else {
+        const c = TOP_KEYS[selCol], zone = isSharp ? idx + 9 : idx;
+        const iv = c.q === "maj" ? [0,4,7] : c.q === "dim" ? [0,3,6] : [0,3,7];
+        note = 48 + k + c.root + oct + iv[zone % 3] + Math.floor(zone / 3) * 12;
+      }
+      const dur = flex[0] > 0.8 ? 1.15 : 0.42;
+      playTone(note, 0.2, dur);
+      if (midiOut) { midiOut.send([0x90, note, 102]); setTimeout(() => midiOut.send([0x80, note, 0]), dur*1000); }
+      el.classList.add("lit"); setTimeout(() => el.classList.remove("lit"), 150);
+      score++; updateOled();
+    }
+
+    function buildStyloPlate() {
+      const natRow = document.getElementById("natRow"), plate = document.getElementById("styloPlate");
+      natRow.innerHTML = "";
+      plate.querySelectorAll(".stylo-sharp").forEach((n) => n.remove());
+      NAT_LBL.forEach((lbl, i) => {
+        const d = document.createElement("div");
+        d.className = "stylo-key" + (topMode === "HARP" ? " harp" : "");
+        d.textContent = topMode === "STYLO" ? (scaleLock ? ["C","D","E","G","A","C5","D5","E5","G5"][i] : lbl) : `H${i+1}`;
+        d.onpointerdown = () => { dragging = true; triggerStylo(false, i, d); };
+        d.onpointerenter = () => { if (dragging) triggerStylo(false, i, d); };
+        natRow.appendChild(d);
+      });
+      SHARPS.forEach((sh, i) => {
+        const d = document.createElement("div");
+        d.className = "stylo-sharp"; d.style.left = sh.left; d.textContent = sh.lbl;
+        d.onpointerdown = (e) => { e.stopPropagation(); dragging = true; triggerStylo(true, i, d); };
+        d.onpointerenter = () => { if (dragging) triggerStylo(true, i, d); };
+        plate.appendChild(d);
+      });
+    }
+
+    function renderRails() {
+      const topEl = document.getElementById("topRail"), botEl = document.getElementById("botRail");
+      topEl.innerHTML = ""; botEl.innerHTML = "";
+      const order = handRight ? [0,1,2,3,4,5,6,7] : [7,6,5,4,3,2,1,0];
+      order.forEach((i) => {
+        const c = TOP_KEYS[i], b = document.createElement("button");
+        b.className = "key melody" + (c.g?" golden":"") + (i===selCol?" active":"");
+        b.innerHTML = `<span>${c.lbl}</span><small>${c.rom}</small>`;
+        b.onclick = () => {
+          selCol = i;
+          if (memRec) { memSlots[memIdx++] = i; if (memIdx >= 4) { memIdx = 0; memRec = false; memPlay = true; } }
+          const k = Number(document.getElementById("keySel").value);
+          [0, c.q==="maj"?4:3, c.q==="dim"?6:7].forEach((st) => playTone(60 + k + c.root + st, 0.08, 0.5));
+          renderRails(); updateOled();
+        };
+        topEl.appendChild(b);
+      });
+      order.forEach((i) => {
+        const b = document.createElement("button");
+        let cls = "key seq";
+        if (botMode === "LIVE") {
+          if (i===0 && beatTimer) cls += " mint-on";
+          if (i===2 && fillQ) cls += " org-on";
+          if (i===3 && dropOn) cls += " org-on";
+          if (i===4 && (memRec || memPlay)) cls += memRec ? " org-on" : " mint-on";
+          if (i===5 || i===6) cls += " cyan-on";
+          b.innerHTML = `<span>${LIVE_BTNS[i].lbl}</span><small>${LIVE_BTNS[i].sub}</small>`;
+        } else {
+          if (seqGrid[0][i]) cls += " org-on";
+          if (beatTimer && (step % 8) === i) cls += " playhead";
+          b.innerHTML = `<span>${i+1}</span><small>KCK</small>`;
+        }
+        b.className = cls;
+        b.onclick = () => {
+          if (botMode === "SEQ") seqGrid[0][i] = seqGrid[0][i] ? 0 : 1;
+          else if (i===0) beatTimer ? stopBeat() : startBeat();
+          else if (i===2) { fillQ = true; if (!beatTimer) startBeat(); }
+          else if (i===3) dropOn = !dropOn;
+          else if (i===4) { if (!memRec && !memPlay) { memRec = true; memIdx = 0; } else if (memRec) { memRec = false; memPlay = true; } else memPlay = false; }
+          else if (i===7) { const gs = document.getElementById("grooveSel"); gs.value = (Number(gs.value)+1)%GROOVES.length; document.getElementById("bpmIn").value = GROOVES[Number(gs.value)].bpm; if (beatTimer) { stopBeat(); startBeat(); } }
+          renderRails(); updateOled();
+        };
+        botEl.appendChild(b);
+      });
+    }
+
+    function updateOled() {
+      document.getElementById("oledBpm").textContent = `${handRight?"[R]":"[L]"} ${document.getElementById("bpmIn").value}`;
+      document.getElementById("oledMode").textContent = topMode;
+      document.getElementById("oledScore").textContent = String(score).padStart(4, "0");
+      document.getElementById("oledChord").textContent = TOP_KEYS[selCol].lbl;
+      document.getElementById("oledSub").textContent = GROOVES[Number(document.getElementById("grooveSel").value)].name;
+      document.getElementById("topModeTag").textContent = topMode==="STYLO" ? `STYLO LEAD (LOCK ${scaleLock?"ON":"OFF"})` : "OMNI HARP STRUM";
+      document.getElementById("botModeTag").textContent = botMode==="LIVE" ? "▼ BOTTOM: LIVE BEAT DECK" : "▼ BOTTOM: 8-STEP SEQ";
+      document.getElementById("btnModeT").textContent = `MODE_T: ${topMode}`;
+      document.getElementById("btnModeB").textContent = `MODE_B: ${botMode}`;
+      document.getElementById("btnLock").textContent = `SCALE-LOCK: ${scaleLock?"ON":"OFF"}`;
+      applyLiveBend();
+    }
+
+    function stepTick() {
+      const g = GROOVES[Number(document.getElementById("grooveSel").value)], s = step % 16;
+      if (s === 0 && memPlay) { selCol = memSlots[bar % 4]; bar = (bar + 1) % 4; }
+      let bd = botMode==="SEQ" ? (seqGrid[0][s%8]?14:0) : parseInt(g.bd[s], 16);
+      let sd = parseInt(g.sd[s], 16), hh = parseInt(g.hh[s], 16);
+      if (fillQ && s >= 12) { sd = 14; hh = 0; }
+      if (!dropOn) { if (bd) playDrum("bd", bd/15); if (sd) playDrum("sd", sd/15); }
+      if (hh) playDrum("hh", hh/15);
+      step = (step + 1) % 16; if (step === 0) fillQ = false;
+      if (botMode === "SEQ" || s === 0) { renderRails(); updateOled(); }
+    }
+    function startBeat() { const ms = 60000 / (Number(document.getElementById("bpmIn").value) * 4); stepTick(); beatTimer = setInterval(stepTick, ms); }
+    function stopBeat() { clearInterval(beatTimer); beatTimer = null; step = 0; }
+
+    window.addEventListener("pointerup", () => dragging = false);
+    const spk = document.getElementById("teSpk");
+    for (let i = 0; i < 25; i++) spk.appendChild(document.createElement("i"));
+    const gs = document.getElementById("grooveSel");
+    GROOVES.forEach((g,i) => { const o = document.createElement("option"); o.value=i; o.textContent=`${i+1}. ${g.name}`; gs.appendChild(o); });
+    gs.onchange = () => { document.getElementById("bpmIn").value = GROOVES[Number(gs.value)].bpm; if (beatTimer) { stopBeat(); startBeat(); } updateOled(); };
+    document.getElementById("bpmIn").onchange = () => { if (beatTimer) { stopBeat(); startBeat(); } updateOled(); };
+    document.getElementById("btnModeT").onclick = () => { topMode = topMode==="STYLO"?"HARP":"STYLO"; buildStyloPlate(); updateOled(); };
+    document.getElementById("btnModeB").onclick = () => { botMode = botMode==="LIVE"?"SEQ":"LIVE"; renderRails(); updateOled(); };
+    document.getElementById("btnLock").onclick = () => { scaleLock = !scaleLock; buildStyloPlate(); updateOled(); };
+    document.getElementById("btnFlip").onclick = () => { handRight = !handRight; renderRails(); updateOled(); };
+    document.getElementById("btnMidi").onclick = async () => {
+      if (!navigator.requestMIDIAccess) return alert("WebMIDI requires Chrome/Edge.");
+      const acc = await navigator.requestMIDIAccess(); midiOut = [...acc.outputs.values()][0] || null;
+      alert(midiOut ? `Connected -> ${midiOut.name}` : "No external MIDI found — using Web Audio preview!");
+    };
+    document.getElementById("btnExport").onclick = () => {
+      const p = { schema:"omniglove.preset.v1", rev:"S.1", mode:topMode, scaleLock, bpm:Number(document.getElementById("bpmIn").value), chordMem:memSlots.map(i=>TOP_KEYS[i].lbl) };
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(p,null,2)],{type:"application/json"})); a.download="omni-glove-rev-s1.json"; a.click();
+    };
+    for (let i=0;i<5;i++) { const inp = document.getElementById("f"+i); inp.oninput = () => { flex[i]=Number(inp.value)/100; document.getElementById("v"+i).textContent=inp.value+"%"; applyLiveBend(); }; }
+    document.getElementById("whammy").oninput = (e) => { whammy = Number(e.target.value)/100; document.getElementById("vWham").textContent = (whammy*2).toFixed(1)+"st"; applyLiveBend(); };
+
+    buildStyloPlate(); renderRails(); updateOled();
+  </script>
+</body>
+</html>
